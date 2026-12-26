@@ -6,6 +6,146 @@
     <description>Jev research papers, ordered by first public publication date.</description>
     <language>en</language>
     <item>
+      <title>Auditing LLM-as-a-Judge Biases in Decision Models</title>
+      <link>https://arxiv.org/abs/2612.41429</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.41429#publication</guid>
+      <description>Audits seven judging biases across 20 decision models and compares 19 open models with their backbones. Training attenuates cue effects but leaves answer-order and authority sensitivity; an incorrect authority cue reduces financial-question accuracy from 79% to 53%.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making</title>
+      <link>https://arxiv.org/abs/2612.41022</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.41022#publication</guid>
+      <description>Distills self-generated reasoning into a single-pass decision student using option classification and an auxiliary rationale loss coupled through an attention bottleneck. Reports better data efficiency than label-only tuning; serving speed and cost gains depend on the compared configurations.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Order-Blind, or Just Blind to the Test? Three Patterns of Position Bias in Decision-Model Judges</title>
+      <link>https://arxiv.org/abs/2612.34397</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.34397#publication</guid>
+      <description>Tests seven decision models on RewardBench 2 under four option orders. Similar aggregate accuracy hides selection changes on roughly one fifth of items; Jev exhibits a slot preference missed by a standard primacy/recency test, while averaging two orderings improves stability.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Benchmarking hosted and local System One models on regulated and sensitive text</title>
+      <link>https://arxiv.org/abs/2612.22646</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.22646#publication</guid>
+      <description>Compares Jev with seven local models on 13 datasets and 27,740 scored items. Two 27B models match pooled AUROC within reported uncertainty, but thresholds differ by dataset; Jev changes labels on 314 of 29,738 repeated requests while local models remain stable.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle</title>
+      <link>https://arxiv.org/abs/2612.22634</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.22634#publication</guid>
+      <description>Benchmarks 18 decision models on 15,696 agent-lifecycle items spanning eight domains and 80 tasks. Agent-native trajectory verification and failure localization remain difficult; reference verification uses agreement between frontier language models.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Shield-Jev 1.0: A Calibrated Enterprise Risk Decision Model</title>
+      <link>https://arxiv.org/abs/2612.21442</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.21442#publication</guid>
+      <description>Introduces adapter-based calibrated multi-task decision adaptation for enterprise risk, including multi-select scoring and abstention. Reports improved accuracy and ECE on GRC-Decision-Index and fewer forced guesses when options or evidence are missing.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Decision Models as Safety Judges for LLM Agents: An Empirical Study</title>
+      <link>https://arxiv.org/abs/2612.19660</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.19660#publication</guid>
+      <description>Compares six decision models, three guardrails and three LLM judges across five agent checkpoints. Leading decision models reach about 84–85% average F1, while frontier judges retain advantages on complex tool calls and external content; robustness depends on model and configuration.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Efficient Phishing Website Detection with Typed Decision Models</title>
+      <link>https://arxiv.org/abs/2612.16558</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.16558#publication</guid>
+      <description>Uses twelve decision-model indicator probabilities as features for a cheap release-only phishing filter. Frozen Putra thresholds miss 19–56% of phishing pages on PhreshPhish; refitting the downstream classifier restores F1 to about 0.92–0.95 while leaving the decision model fixed.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models</title>
+      <link>https://arxiv.org/abs/2612.16507</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.16507#publication</guid>
+      <description>Studies adversarial transfer between typed decision models sharing a pretrained checkpoint. Public sibling models transfer more strongly than the shared ancestor on six held-out targets; adversarial training helps in-domain but gives inconsistent cross-domain protection.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Decision Models Are Fast but Lenient Judges</title>
+      <link>https://arxiv.org/abs/2612.12159</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.12159#publication</guid>
+      <description>Shows that correct multiple-choice answers do not imply reliable verification: on 97 jointly solved questions, Jev rejects 63.4% of incorrect responses versus 93.7% for a reasoning-enabled comparator. Trusted reference answers help more than prompt rewording.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Can Decision Models Authorize Actions Safely When Visual Relations Change?</title>
+      <link>https://arxiv.org/abs/2612.10068</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.10068#publication</guid>
+      <description>Tests ten model configurations on 576 held-out visual/text pairs across eight templates. Jev can approve after a repair even when another requirement remains unmet; verified facts correct some errors but also introduce false blocks.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>When Can You Trust a Jev Probability? Typed Decision Models as Measurements</title>
+      <link>https://arxiv.org/abs/2612.07552</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.07552#publication</guid>
+      <description>Studies how supervised and reinforcement-learning objectives shape calibration. Temperature scaling can repair calibration without recovering correctness discrimination lost under accuracy-only rewards; a Brier term preserves more information, while ambiguity and missing evidence remain problematic.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Evaluating Jev for LLM Moderation and Cascaded Guardrails</title>
+      <link>https://arxiv.org/abs/2612.07408</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.07408#publication</guid>
+      <description>Evaluates fixed Jev 1.13 against two guardrails: gains over Llama Guard do not generalize to Qwen3Guard or response cascades. Default settings flag 63.7% of benign OR-Bench-Hard prompts, and fake-verdict attacks still flip decisions despite separate instruction fields.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades</title>
+      <link>https://arxiv.org/abs/2612.06384</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.06384#publication</guid>
+      <description>Combines online confidence calibration, adaptive Jev cascades and selective human feedback. Reports error below 5% with 83.5–94.2% coverage on three judge benchmarks; the theoretical error bound is conditional and asymptotic.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond</title>
+      <link>https://arxiv.org/abs/2611.38709</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.38709#publication</guid>
+      <description>Surveys 1,359 reported vulnerabilities across 523 System One applications, organizing 17 vulnerability types and 34 root causes across five workflow stages. Examines mitigation practices and trade-offs between enforcement and application functionality.</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jevidence: Evidence for System One Model Decisions</title>
+      <link>https://arxiv.org/abs/2611.36493</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.36493#publication</guid>
+      <description>Predicts leave-one-out segment attribution from attention features with a linear probe, adding 2–7% inference overhead. Across seven datasets, reports stronger evidence recovery than nine baselines; evidence retrieval is distinct from correctness of the underlying decision.</description>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Too Fast to Doubt? Skipping Reasoning Leaves Jev-like Models Vulnerable</title>
+      <link>https://arxiv.org/abs/2611.27679</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.27679#publication</guid>
+      <description>Audits four decision models on 1,440 paired synthetic browser tasks. Poisoned conclusions and interpretations sharply increase calibration error; a small matched shared-backbone comparison finds short reasoning more robust but slower than native decisions.</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Same Facts, Different Decision: Fact-Invariant Manipulation and Provenance-Based Defense in Typed Decision Models</title>
+      <link>https://arxiv.org/abs/2611.27016</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.27016#publication</guid>
+      <description>Tests persuasive outside comments constrained not to add facts. Reports that a provenance gate, which rechecks changed decisions without outside comments, blocks the evaluated attacks while accepting trusted updates; results depend on the verified fact constraint and benchmark.</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>VisualJevBench: A Benchmark and Black-Box Attacks for Visual Typed Decision Models</title>
+      <link>https://arxiv.org/abs/2611.25435</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.25435#publication</guid>
+      <description>Introduces 800 images and 3,200 questions covering four visual manipulation surfaces. Reports up to 69.6% image-specific attack success and 33.15% mean universal transfer success on unseen images against Jev 1.14.0.</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JEV vs. LLMs: A Comparative Analysis for Phishing Email Detection</title>
+      <link>https://arxiv.org/abs/2611.23683</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.23683#publication</guid>
+      <description>Compares Jev 1.13 with three LLMs on 1,500 labeled emails. Jev leads the tested configurations with 79.67% accuracy, 82.62% F1 and Brier score 0.1698; the single-corpus comparison does not establish standalone deployment safety.</description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>FaceJev: Direct Visual Decisions for Face Forgery Detection</title>
       <link>https://arxiv.org/abs/2611.21604</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2611.21604#publication</guid>
@@ -1264,146 +1404,6 @@
       <guid isPermaLink="false">https://arxiv.org/abs/2610.08775#publication</guid>
       <description>Benchmarks agents that build reusable artifacts for large workloads; most runs lose quality relative to zero-shot calls, while selected artifacts approach Jev at lower projected API cost.</description>
       <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Same-Number Citation Swaps: Stress-Testing Jev as a Financial Evidence Judge</title>
-      <link>https://arxiv.org/abs/2610.08675</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.08675#publication</guid>
-      <description>Holds arithmetic and operand values fixed while swapping financial citations; Jev misses some wrong-role evidence and rejects some equivalent evidence, with column rendering changing the trade-off.</description>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Token-Efficient Multi-Agent Collaboration via System One-Guided Computational Division of Labor</title>
-      <link>https://arxiv.org/abs/2610.08155</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.08155#publication</guid>
-      <description>Uses a Laya controller, compact evidence reader and bounded task menus to coordinate LLM workers; reports lower GPT token use and end-to-end latency across seven benchmarks.</description>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>When Plans Change Answers: Formalizing Cost-Accuracy Optimization for Semantic Queries</title>
-      <link>https://arxiv.org/abs/2610.08089</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.08089#publication</guid>
-      <description>Formalizes contribution-weighted semantic-query quality; v2 adds confidence-centric skipping of unscored tuples once predicted output targets are guaranteed.</description>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Benchmarking System One Models in Online Moderation</title>
-      <link>https://arxiv.org/abs/2610.07953</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.07953#publication</guid>
-      <description>Separates moderation rules, retrieved precedents and answer inventories across five benchmarks; Jev benefits from precedents in matched settings, while Laya often changes its operating point without better discrimination.</description>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>SanSi: A Looped Typed Decision Model for System 1.5 Thinking</title>
-      <link>https://arxiv.org/abs/2610.07730</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.07730#publication</guid>
-      <description>Trains typed readouts after repeated backbone loops; eight loops improve accuracy at fixed model shape, but cost more compute and calibrate worse than three loops.</description>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Readout Stability in Prefill-Only Decision Models:Zero-Label Prediction and Inference-Time Compute Allocation</title>
-      <link>https://arxiv.org/abs/2610.07716</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.07716#publication</guid>
-      <description>Tests cached first-pass rankings under candidate-menu changes and compares re-asking with model cascades; ranking stability supports computation reuse but does not itself identify unlabeled accuracy.</description>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CLM-as-a-Judge: Evaluating an Open Contrastive Decision Model on Public Judge Benchmarks</title>
-      <link>https://arxiv.org/abs/2610.07177</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.07177#publication</guid>
-      <description>Held-out temperature scaling lowers CLM judge ECE without improving accuracy. Retaining at least 97% of a stronger judge’s accuracy still escalates 92.3–100% of requests; low order-flip rates do not establish useful judging or measured end-to-end savings.</description>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ufakzeka-karar: An Open Turkish Typed-Decision Model with Order-Invariant Option Scoring</title>
-      <link>https://arxiv.org/abs/2610.06744</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.06744#publication</guid>
-      <description>Scores Turkish answer options independently at shared positions to remove order effects; supervised training beats the tested REINFORCE variant, while temperature calibration degrades on held-out question types.</description>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>JEV versus LLMs: Accuracy, Cost and Calibration on Seven Political Science Replications</title>
-      <link>https://arxiv.org/abs/2610.06625</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.06625#publication</guid>
-      <description>Replicates seven annotation and scaling studies: Jev is faster, matches or approaches comparison models on several tasks, and has no price advantage over the reported batch-rate baseline.</description>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>SoK: Semantic Decision Engines in Network Control Loops</title>
-      <link>https://arxiv.org/abs/2610.06425</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.06425#publication</guid>
-      <description>Audits 139 network-control paper families and separates decision latency from verified service completion; queueing and coverage checks can reverse admission decisions.</description>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GraphDecide: Benchmarking System One Models on Graph Tasks</title>
-      <link>https://arxiv.org/abs/2610.06354</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.06354#publication</guid>
-      <description>Benchmarks graph structure, graph-text evidence and sequential optimization across fourteen model-interface configurations; Jev benefits from heuristic proposals but gains over fixed rules depend on the task.</description>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Hidden Risks of Jev: An Empirical Study of Security, Privacy, and Dual Use</title>
-      <link>https://arxiv.org/abs/2610.04985</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.04985#publication</guid>
-      <description>Studies input manipulation, constrained-output privacy and defensive detection; official Jev API experiments and controlled NanoJev training experiments expose distinct risks.</description>
-      <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>System One Models for Wireless Decision-Making:Applications and Performance Evaluation</title>
-      <link>https://arxiv.org/abs/2610.04345</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.04345#publication</guid>
-      <description>Measures the quality/latency trade-off in antenna selection and RAN slicing: Jev responds faster, while utility gains depend on the task and execution costs.</description>
-      <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>General Decision Models: Benchmarking and Insights Beyond Jev</title>
-      <link>https://arxiv.org/abs/2610.03935</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.03935#publication</guid>
-      <description>Introduces the bilingual JEVal benchmark and reasoning-to-readout self-distillation for SII-Decision models. Local decision efficiency does not ensure calibrated uncertainty or reliable multi-step behavior; the original abstract reports failures on long trajectories and aggregate social estimates.</description>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Benchmarking Candidate Coverage in Typed Decision Models</title>
-      <link>https://arxiv.org/abs/2610.03387</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.03387#publication</guid>
-      <description>Pairs present and omitted reference labels at matched candidate counts; Jev and Laya show task-dependent detection versus false-rejection trade-offs.</description>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>To Jev or Not? Evaluating the Accuracy and Efficiency of Structured Decision Models for Hate-Speech Moderation</title>
-      <link>https://arxiv.org/abs/2610.03324</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.03324#publication</guid>
-      <description>Compares six decision-model configurations for hate-speech moderation; supplied definitions and question decomposition do not consistently improve agreement with labels.</description>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>SecJev: Bringing Security Expertise to System One Decision Models</title>
-      <link>https://arxiv.org/abs/2610.03073</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.03073#publication</guid>
-      <description>Specializes a shared candidate scorer with security LoRA adapters; strong in-domain gains coexist with limited latency gains over one-token generation and transfer false alarms.</description>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Labels Override Definitions in Jev-Style Typed Decision Models</title>
-      <link>https://arxiv.org/abs/2610.02586</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.02586#publication</guid>
-      <description>Tests whether open typed decision models follow option labels or their definitions across eleven tasks and PolicyBench. A reciprocal prompt-rendering edit induces or removes label bias without changing weights, locating the tested failure in interface rendering rather than necessarily in the decision head.</description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Fast Models, Slow Evidence: A Paired and Self-Audited Evaluation of System-1 Decision Models for LLM Agent Harnesses</title>
-      <link>https://arxiv.org/abs/2610.02267</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.02267#publication</guid>
-      <description>A paired Jev–Laya audit covers 7,283 agent-harness cases and 6,640 robustness variants. Jev leads on nine of eleven decisions, while neither beats chance on zero-shot model routing; corrected cost accounting, held-out thresholds and content controls substantially narrow deployment claims.</description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>LLM2Jev: LLMs Are Already Jev-Style Decision Models -- When and How to Fine-Tune Them</title>
-      <link>https://arxiv.org/abs/2610.02076</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.02076#publication</guid>
-      <description>Studies when existing LLMs already support Jev-style decisions.</description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

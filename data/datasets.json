@@ -788,5 +788,17 @@
     "type": "paper",
     "checked": "2026-11-17",
     "verification": "Author-built derivative corpus described in full v1. Frozen dataset artifact not independently verified; paper fallback, not an upstream dataset substitution."
+  },
+  "Putra phishing website dataset": {
+    "url": "https://zenodo.org/records/8041387",
+    "type": "dataset",
+    "checked": "2026-12-26",
+    "verification": "Original Zenodo metadata and file inventory verified. Full dataset has 10,395 pages; the paper evaluates cleaned subsets. Dataset archives not downloaded."
+  },
+  "PhreshPhish": {
+    "url": "https://huggingface.co/datasets/phreshphish/phreshphish",
+    "type": "dataset",
+    "checked": "2026-12-26",
+    "verification": "Official dataset card reached through arXiv:2507.10854. HTML/URL pairs; CC BY 4.0, anti-phishing research use. Paper uses a balanced 2,500-page subset; dataset files not downloaded."
   }
 }

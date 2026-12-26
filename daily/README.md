@@ -2,6 +2,68 @@
 
 Grouped by first public publication date.
 
+## 2026-12-24
+
+- [Auditing LLM-as-a-Judge Biases in Decision Models](https://arxiv.org/abs/2612.41429) — Audits seven judging biases across 20 decision models and compares 19 open models with their backbones. Training attenuates cue effects but leaves answer-order and authority sensitivity; an incorrect authority cue reduces financial-question accuracy from 79% to 53%. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.41429v1)
+- [Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making](https://arxiv.org/abs/2612.41022) — Distills self-generated reasoning into a single-pass decision student using option classification and an auxiliary rationale loss coupled through an attention bottleneck. Reports better data efficiency than label-only tuning; serving speed and cost gains depend on the compared configurations. `Method` · [PDF](https://arxiv.org/pdf/2612.41022v1)
+
+## 2026-12-21
+
+- [Order-Blind, or Just Blind to the Test? Three Patterns of Position Bias in Decision-Model Judges](https://arxiv.org/abs/2612.34397) — Tests seven decision models on RewardBench 2 under four option orders. Similar aggregate accuracy hides selection changes on roughly one fifth of items; Jev exhibits a slot preference missed by a standard primacy/recency test, while averaging two orderings improves stability. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.34397v1)
+
+## 2026-12-14
+
+- [Benchmarking hosted and local System One models on regulated and sensitive text](https://arxiv.org/abs/2612.22646) — Compares Jev with seven local models on 13 datasets and 27,740 scored items. Two 27B models match pooled AUROC within reported uncertainty, but thresholds differ by dataset; Jev changes labels on 314 of 29,738 repeated requests while local models remain stable. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.22646v1)
+- [AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](https://arxiv.org/abs/2612.22634) — Benchmarks 18 decision models on 15,696 agent-lifecycle items spanning eight domains and 80 tasks. Agent-native trajectory verification and failure localization remain difficult; reference verification uses agreement between frontier language models. `Benchmark · Evaluation` · [PDF](https://arxiv.org/pdf/2612.22634v1)
+- [Shield-Jev 1.0: A Calibrated Enterprise Risk Decision Model](https://arxiv.org/abs/2612.21442) — Introduces adapter-based calibrated multi-task decision adaptation for enterprise risk, including multi-select scoring and abstention. Reports improved accuracy and ECE on GRC-Decision-Index and fewer forced guesses when options or evidence are missing. `Method · Benchmark` · [PDF](https://arxiv.org/pdf/2612.21442v1)
+
+## 2026-12-12
+
+- [Decision Models as Safety Judges for LLM Agents: An Empirical Study](https://arxiv.org/abs/2612.19660) — Compares six decision models, three guardrails and three LLM judges across five agent checkpoints. Leading decision models reach about 84–85% average F1, while frontier judges retain advantages on complex tool calls and external content; robustness depends on model and configuration. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.19660v1)
+
+## 2026-12-10
+
+- [Efficient Phishing Website Detection with Typed Decision Models](https://arxiv.org/abs/2612.16558) — Uses twelve decision-model indicator probabilities as features for a cheap release-only phishing filter. Frozen Putra thresholds miss 19–56% of phishing pages on PhreshPhish; refitting the downstream classifier restores F1 to about 0.92–0.95 while leaving the decision model fixed. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.16558v1) · [Code](https://github.com/sbaresearch/decisionModelPhishing)
+- [Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507) — Studies adversarial transfer between typed decision models sharing a pretrained checkpoint. Public sibling models transfer more strongly than the shared ancestor on six held-out targets; adversarial training helps in-domain but gives inconsistent cross-domain protection. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.16507v1)
+
+## 2026-12-07
+
+- [Decision Models Are Fast but Lenient Judges](https://arxiv.org/abs/2612.12159) — Shows that correct multiple-choice answers do not imply reliable verification: on 97 jointly solved questions, Jev rejects 63.4% of incorrect responses versus 93.7% for a reasoning-enabled comparator. Trusted reference answers help more than prompt rewording. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.12159v1)
+
+## 2026-12-06
+
+- [Can Decision Models Authorize Actions Safely When Visual Relations Change?](https://arxiv.org/abs/2612.10068) — Tests ten model configurations on 576 held-out visual/text pairs across eight templates. Jev can approve after a repair even when another requirement remains unmet; verified facts correct some errors but also introduce false blocks. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.10068v1)
+
+## 2026-12-04
+
+- [When Can You Trust a Jev Probability? Typed Decision Models as Measurements](https://arxiv.org/abs/2612.07552) — Studies how supervised and reinforcement-learning objectives shape calibration. Temperature scaling can repair calibration without recovering correctness discrimination lost under accuracy-only rewards; a Brier term preserves more information, while ambiguity and missing evidence remain problematic. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.07552v1)
+- [Evaluating Jev for LLM Moderation and Cascaded Guardrails](https://arxiv.org/abs/2612.07408) — Evaluates fixed Jev 1.13 against two guardrails: gains over Llama Guard do not generalize to Qwen3Guard or response cascades. Default settings flag 63.7% of benign OR-Bench-Hard prompts, and fake-verdict attacks still flip decisions despite separate instruction fields. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.07408v1)
+
+## 2026-12-03
+
+- [From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades](https://arxiv.org/abs/2612.06384) — Combines online confidence calibration, adaptive Jev cascades and selective human feedback. Reports error below 5% with 83.5–94.2% coverage on three judge benchmarks; the theoretical error bound is conditional and asymptotic. `Method · Evaluation` · [PDF](https://arxiv.org/pdf/2612.06384v1)
+
+## 2026-11-28
+
+- [Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond](https://arxiv.org/abs/2611.38709) — Surveys 1,359 reported vulnerabilities across 523 System One applications, organizing 17 vulnerability types and 34 root causes across five workflow stages. Examines mitigation practices and trade-offs between enforcement and application functionality. `Evaluation` · [PDF](https://arxiv.org/pdf/2611.38709v1)
+
+## 2026-11-26
+
+- [Jevidence: Evidence for System One Model Decisions](https://arxiv.org/abs/2611.36493) — Predicts leave-one-out segment attribution from attention features with a linear probe, adding 2–7% inference overhead. Across seven datasets, reports stronger evidence recovery than nine baselines; evidence retrieval is distinct from correctness of the underlying decision. `Method · Evaluation` · [PDF](https://arxiv.org/pdf/2611.36493v1)
+
+## 2026-11-20
+
+- [Too Fast to Doubt? Skipping Reasoning Leaves Jev-like Models Vulnerable](https://arxiv.org/abs/2611.27679) — Audits four decision models on 1,440 paired synthetic browser tasks. Poisoned conclusions and interpretations sharply increase calibration error; a small matched shared-backbone comparison finds short reasoning more robust but slower than native decisions. `Evaluation` · [PDF](https://arxiv.org/pdf/2611.27679v1)
+- [Same Facts, Different Decision: Fact-Invariant Manipulation and Provenance-Based Defense in Typed Decision Models](https://arxiv.org/abs/2611.27016) — Tests persuasive outside comments constrained not to add facts. Reports that a provenance gate, which rechecks changed decisions without outside comments, blocks the evaluated attacks while accepting trusted updates; results depend on the verified fact constraint and benchmark. `Evaluation` · [PDF](https://arxiv.org/pdf/2611.27016v1)
+
+## 2026-11-19
+
+- [VisualJevBench: A Benchmark and Black-Box Attacks for Visual Typed Decision Models](https://arxiv.org/abs/2611.25435) — Introduces 800 images and 3,200 questions covering four visual manipulation surfaces. Reports up to 69.6% image-specific attack success and 33.15% mean universal transfer success on unseen images against Jev 1.14.0. `Benchmark · Evaluation` · [PDF](https://arxiv.org/pdf/2611.25435v1)
+
+## 2026-11-18
+
+- [JEV vs. LLMs: A Comparative Analysis for Phishing Email Detection](https://arxiv.org/abs/2611.23683) — Compares Jev 1.13 with three LLMs on 1,500 labeled emails. Jev leads the tested configurations with 79.67% accuracy, 82.62% F1 and Brier score 0.1698; the single-corpus comparison does not establish standalone deployment safety. `Evaluation` · [PDF](https://arxiv.org/pdf/2611.23683v1)
+
 ## 2026-11-16
 
 - [FaceJev: Direct Visual Decisions for Face Forgery Detection](https://arxiv.org/abs/2611.21604) — FaceJev shares one image encoding across eight facial-part anomaly decisions and trains them with part-level labels and FS-GRPO. The authors report a 7.25-point gain over the strongest baseline on unseen manipulations; detailed split and attribution checks remain pending. `Method · Dataset` · [PDF](https://arxiv.org/pdf/2611.21604v1)

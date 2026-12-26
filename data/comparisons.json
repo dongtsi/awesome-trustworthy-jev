@@ -2129,5 +2129,27 @@
     },
     "source_section": "Complete v1 HTML, Sections 1–6, Tables 1–7 and Appendix A",
     "source": "https://arxiv.org/html/2611.08325v1"
+  },
+  {
+    "id": "2612.16558",
+    "category": "applications/phishing",
+    "datasets": [
+      "Putra phishing website dataset",
+      "PhreshPhish"
+    ],
+    "data_role": {
+      "en": "Putra: 2,632 development pages (1,298 phishing), 6,154 evaluated holdout pages and a 3,460-page cascade subset (346 phishing). PhreshPhish: 2,500 balanced pages, HTML/URL without screenshots.",
+      "zh": "Putra含2,632条开发页（1,298条钓鱼）、6,154条实际评估留出页，以及3,460条级联子集（346条钓鱼）。PhreshPhish取2,500条均衡样本，只有HTML/URL，无截图。"
+    },
+    "design": {
+      "en": "Seven open decision models and Jev 1.14; identical 1,000-token HTML-derived reports. S3 uses twelve indicator probabilities in a downstream classifier. Five-fold predictions; development classifier/threshold selection remains optimistic. Two selected filters are frozen for holdout and cross-dataset transfer. Cascade predictions combine stored per-page outputs; absent second-stage output counts as phishing. Prevalence projections fix class-conditional rates.",
+      "zh": "七个开放决策模型及Jev 1.14读取相同的千token HTML派生摘要。S3把十二项概率输入下游分类器；采用五折预测，但开发集分类器及阈值选择仍偏乐观。两个选定过滤器冻结后测试留出与跨数据集迁移。级联逐页组合缓存输出，第二阶段缺失按钓鱼处理；低发生率投影保持类条件错误率不变。"
+    },
+    "reading": {
+      "en": "Frozen Putra best-filter misses: 0.89% (95% CI 0.59–1.29) at a 1% target; 1.78% (1.34–2.31) at 2%. Transferred 1%-target settings release 18.6–36.3% phishing with verdict scores and 41.5–55.8% with CatBoost. Refitting restores CatBoost F1 to 0.922–0.951. Conservative 500-label/2%-target adaptation releases 0.6% while escalating 57%. Same-sample adaptive threshold search does not guarantee future miss control. Runtime excludes preprocessing and combines different GPUs.",
+      "zh": "Putra冻结最佳过滤器在1%目标下漏放0.89%（95%区间0.59–1.29），2%目标下1.78%（1.34–2.31），区间上界均超过目标。冻结的1%目标设置迁移后，裁决概率漏放18.6%至36.3%，CatBoost漏放41.5%至55.8%。重拟合后CatBoost F1恢复0.922至0.951。500标签、2%目标的保守适配漏放0.6%但转交57%。同批数据自适应选阈值本身不提供未来漏放率保证；耗时排除预处理并组合不同GPU。"
+    },
+    "source_section": "Targeted review: Sections 4.1–4.6, 5.1–5.2, 6–7; Tables 3–5 and 7–10. Appendices pending.",
+    "source": "https://arxiv.org/html/2612.16558v1"
   }
 ]

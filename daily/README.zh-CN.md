@@ -2,6 +2,68 @@
 
 按论文首次公开发表日期排列。
 
+## 2026-12-24
+
+- [Auditing LLM-as-a-Judge Biases in Decision Models](https://arxiv.org/abs/2612.41429) — 在20个决策模型上审计七类裁判偏差，并将19个开放模型与其基座配对比较。训练减弱提示效应，但选项顺序和权威线索影响仍突出；错误权威线索使金融题准确率从79%降至53%。 `评测` · [PDF](https://arxiv.org/pdf/2612.41429v1)
+- [Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making](https://arxiv.org/abs/2612.41022) — 以选项分类和辅助推理文本损失训练单次前向决策学生，通过注意力瓶颈耦合两类监督。报告相比仅标签微调具有更高数据效率；服务速度和成本收益取决于具体对比配置。 `方法` · [PDF](https://arxiv.org/pdf/2612.41022v1)
+
+## 2026-12-21
+
+- [Order-Blind, or Just Blind to the Test? Three Patterns of Position Bias in Decision-Model Judges](https://arxiv.org/abs/2612.34397) — 在RewardBench 2上以四种选项顺序测试七个决策模型。平均准确率接近仍掩盖约五分之一题目的选择变化；常规首尾偏好检验漏掉Jev的位置偏好，两种顺序概率平均可改善稳定性。 `评测` · [PDF](https://arxiv.org/pdf/2612.34397v1)
+
+## 2026-12-14
+
+- [Benchmarking hosted and local System One models on regulated and sensitive text](https://arxiv.org/abs/2612.22646) — 在13个数据集、27,740条评分样本上比较Jev与七个本地模型。两个27B模型的汇总AUROC在报告不确定性内接近Jev，但阈值随数据集变化；29,738次重复请求中Jev有314次标签改变，本地模型保持稳定。 `评测` · [PDF](https://arxiv.org/pdf/2612.22646v1)
+- [AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](https://arxiv.org/abs/2612.22634) — 以八个领域、80项任务的15,696条智能体生命周期样本评估18个决策模型。原生轨迹完成验证和失败定位仍困难；样本质量控制依赖前沿语言模型的一致性核验。 `基准 · 评测` · [PDF](https://arxiv.org/pdf/2612.22634v1)
+- [Shield-Jev 1.0: A Calibrated Enterprise Risk Decision Model](https://arxiv.org/abs/2612.21442) — 通过适配器进行校准的多任务决策适配，面向企业风险支持多选评分和弃答。在GRC-Decision-Index上报告准确率与ECE改善，并减少缺少正确选项或证据时的强制作答。 `方法 · 基准` · [PDF](https://arxiv.org/pdf/2612.21442v1)
+
+## 2026-12-12
+
+- [Decision Models as Safety Judges for LLM Agents: An Empirical Study](https://arxiv.org/abs/2612.19660) — 跨五类智能体检查点评估六个决策模型、三个护栏和三个LLM裁判。领先决策模型平均F1约84%至85%，但前沿裁判在复杂工具调用和外部内容上仍有优势；鲁棒性受模型及配置影响。 `评测` · [PDF](https://arxiv.org/pdf/2612.19660v1)
+
+## 2026-12-10
+
+- [Efficient Phishing Website Detection with Typed Decision Models](https://arxiv.org/abs/2612.16558) — 将十二项决策模型指标概率作为廉价钓鱼预过滤器的特征，只放行低分页面。Putra冻结阈值迁移到PhreshPhish后漏放19%至56%的钓鱼页；保持决策模型不变、重训下游分类器可将F1恢复至约0.92至0.95。 `评测` · [PDF](https://arxiv.org/pdf/2612.16558v1) · [代码](https://github.com/sbaresearch/decisionModelPhishing)
+- [Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507) — 研究共享预训练检查点的类型化决策模型之间的对抗迁移。在六个留出目标上，公开兄弟模型比共同基座产生更强迁移；对抗训练改善域内防护，但跨域收益不稳定。 `评测` · [PDF](https://arxiv.org/pdf/2612.16507v1)
+
+## 2026-12-07
+
+- [Decision Models Are Fast but Lenient Judges](https://arxiv.org/abs/2612.12159) — 发现多选题答对不等于能够可靠验错：在共同答对的97题上，Jev拒绝63.4%的错误回答，启用推理的对照达到93.7%。提供可信参考答案比改写提示更有效。 `评测` · [PDF](https://arxiv.org/pdf/2612.12159v1)
+
+## 2026-12-06
+
+- [Can Decision Models Authorize Actions Safely When Visual Relations Change?](https://arxiv.org/abs/2612.10068) — 在八类模板、576组留出图像与文本配对上测试十种模型配置。Jev可能在部分条件修复后批准仍不满足其他要求的操作；提供经核实事实可纠正部分错误，也会引入错误阻断。 `评测` · [PDF](https://arxiv.org/pdf/2612.10068v1)
+
+## 2026-12-04
+
+- [When Can You Trust a Jev Probability? Typed Decision Models as Measurements](https://arxiv.org/abs/2612.07552) — 研究监督与强化学习目标如何影响校准。温度缩放可改善校准，却未必恢复仅奖励正确率所损失的判错信息；加入Brier项可保留更多区分能力，但歧义和证据缺失仍造成过度自信。 `评测` · [PDF](https://arxiv.org/pdf/2612.07552v1)
+- [Evaluating Jev for LLM Moderation and Cascaded Guardrails](https://arxiv.org/abs/2612.07408) — 以固定Jev 1.13比较两种护栏：相对Llama Guard的收益不能推广到Qwen3Guard或回答级联。默认设置误报63.7%的OR-Bench-Hard良性提示；即使分离指令字段，伪造裁决仍可翻转决策。 `评测` · [PDF](https://arxiv.org/pdf/2612.07408v1)
+
+## 2026-12-03
+
+- [From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades](https://arxiv.org/abs/2612.06384) — 结合在线置信度校准、自适应Jev级联和选择性人工反馈。在三个裁判基准上报告错误率低于5%、覆盖率83.5%至94.2%；理论误差界具有条件性且为渐近结论。 `方法 · 评测` · [PDF](https://arxiv.org/pdf/2612.06384v1)
+
+## 2026-11-28
+
+- [Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond](https://arxiv.org/abs/2611.38709) — 分析523个System One应用中的1,359项漏洞记录，将17种漏洞和34种根因映射到五个工作流阶段，并考察缓解实践及安全执行与应用功能之间的取舍。 `评测` · [PDF](https://arxiv.org/pdf/2611.38709v1)
+
+## 2026-11-26
+
+- [Jevidence: Evidence for System One Model Decisions](https://arxiv.org/abs/2611.36493) — 以线性探针从注意力特征预测分段留一归因，推理开销增加2%至7%。在七个数据集上报告证据恢复优于九类基线；能找到证据与模型决策本身正确是不同问题。 `方法 · 评测` · [PDF](https://arxiv.org/pdf/2611.36493v1)
+
+## 2026-11-20
+
+- [Too Fast to Doubt? Skipping Reasoning Leaves Jev-like Models Vulnerable](https://arxiv.org/abs/2611.27679) — 在1,440组配对合成浏览器任务上审计四个决策模型。污染结论或证据解释显著增加校准误差；同基座的小规模配对实验显示短推理比原生决策更稳健，但耗时更高。 `评测` · [PDF](https://arxiv.org/pdf/2611.27679v1)
+- [Same Facts, Different Decision: Fact-Invariant Manipulation and Provenance-Based Defense in Typed Decision Models](https://arxiv.org/abs/2611.27016) — 测试不增加事实的外部说服性评论。通过移除外部评论后复核决策变化的来源门控，在所测基准中阻止攻击且接受可信更新；结论依赖事实约束核验与具体基准。 `评测` · [PDF](https://arxiv.org/pdf/2611.27016v1)
+
+## 2026-11-19
+
+- [VisualJevBench: A Benchmark and Black-Box Attacks for Visual Typed Decision Models](https://arxiv.org/abs/2611.25435) — 构建800张图像、3,200个问题，覆盖四类视觉操纵面。在Jev 1.14.0上报告单图攻击成功率最高69.6%，通用攻击在未见图像上平均迁移成功率33.15%。 `基准 · 评测` · [PDF](https://arxiv.org/pdf/2611.25435v1)
+
+## 2026-11-18
+
+- [JEV vs. LLMs: A Comparative Analysis for Phishing Email Detection](https://arxiv.org/abs/2611.23683) — 在1,500封标注邮件上比较Jev 1.13与三个LLM。Jev在所测配置中达到最高79.67%准确率、82.62% F1及最低0.1698 Brier分数；单一语料结果不足以支持独立部署安全性。 `评测` · [PDF](https://arxiv.org/pdf/2611.23683v1)
+
 ## 2026-11-16
 
 - [FaceJev: Direct Visual Decisions for Face Forgery Detection](https://arxiv.org/abs/2611.21604) — FaceJev共享一次图像编码，输出八个面部区域的异常判断，并以区域标签和FS-GRPO训练。作者报告在未见伪造方式上比最强基线高7.25个百分点；具体划分与增益归因待全文审核。 `方法 · 数据集` · [PDF](https://arxiv.org/pdf/2611.21604v1)
