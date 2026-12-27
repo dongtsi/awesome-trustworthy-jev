@@ -2151,5 +2151,47 @@
     },
     "source_section": "Targeted review: Sections 4.1–4.6, 5.1–5.2, 6–7; Tables 3–5 and 7–10. Appendices pending.",
     "source": "https://arxiv.org/html/2612.16558v1"
+  },
+  {
+    "id": "cyber-jev-bench",
+    "category": "applications/agents",
+    "datasets": [
+      "Cyber-Jev-Bench V1.0 (private evaluation items)"
+    ],
+    "data_role": {
+      "en": "V1.0 reports 92,980 text and 64,414 vision questions over 200+ tasks; 127 text and 60 vision model records. Items, labels and individual predictions remain private.",
+      "zh": "V1.0报告超过200项任务、92,980道文本题及64,414道视觉题，发布127条文本和60条视觉模型记录；题目、标签和逐题预测保密。"
+    },
+    "design": {
+      "en": "Chance-adjust task metrics, average tasks within each domain, then average seven core domains. Index = 80% core + 20% additional-domain aggregate; ranks use unrounded values. Answer rate is separate. We checked arithmetic and ranks for all published records.",
+      "zh": "先按随机基线校正任务分数，再对域内任务及七个核心域等权平均。指数为80%核心域加20%扩展域汇总，按未舍入值排名；作答率单独报告。本轮复算全部公开记录的汇总算术及排名。"
+    },
+    "reading": {
+      "en": "Jev 1.16 text index 67.49 (rank 20), versus Jev 1.14 at 58.60 (rank 36). These are private-evaluation aggregates, not accuracy percentages or evidence of deployment safety; no item-level re-evaluation or significance assessment was possible.",
+      "zh": "Jev 1.16文本指数67.49、排名20，1.14为58.60、排名36。这是私有评测的汇总指数，不是准确率或部署安全保证；无法据公开资料复评逐题结果或检验差异显著性。"
+    },
+    "source_section": "README; docs/DATA.md; docs/SCORING.md; both leaderboard JSONL files; aggregate arithmetic independently checked.",
+    "source": "https://github.com/inclusionAI/cyber-jev-bench/blob/f149886508852a7426ec823364d60275581e8b7e/docs/SCORING.md"
+  },
+  {
+    "id": "jev-polyglot-pt-en",
+    "category": "trustworthiness/reliability",
+    "datasets": [
+      "Jev Polyglot PT-BR/EN paired cases"
+    ],
+    "data_role": {
+      "en": "170 authored cases mirrored PT-BR/EN: 100 main requests × 3 tasks, 50 claim-support cases, and 20 separate prompt-calibration requests. Each condition has 350 main decisions on 150 cases. Cases, keys, frozen questions and cached outputs are published.",
+      "zh": "170个人工案例各有葡英版本：100条主请求各评3任务、50条主张支持案例，以及20条独立提示校准请求。每条件150个主案例产生350项决策；案例、答案、冻结问题和缓存输出公开。"
+    },
+    "design": {
+      "en": "Jev 1.16.0 fixed; case language × label-code language (2×2), with the crossover added after first-run inspection. Independently recounted 600 main/crossover calls. PT-first authored translation and within-request task dependence constrain inference; public registration chronology not independently verified.",
+      "zh": "固定Jev 1.16.0，案例语言与标签代码语言作2×2交叉；交叉设计在查看首轮结果后追加。本轮复算600次主实验及交叉实验缓存调用。葡语先写后译与同请求多任务相关性限制推断；未独立核验公开预注册时间线。"
+    },
+    "reading": {
+      "en": "Correct decisions: PT/PT 334/350, EN/PT 329/350, PT/EN 331/350, EN/EN 330/350. PT/PT versus EN/EN has 8 vs 4 discordances (reported pooled exact p=0.3877), not an equivalence test. T3 and T4 are perfect on this set; PT/PT confidence ≥0.85 retains 285/350 with 283 correct. The confidence slice is descriptive, not a validated deployment threshold.",
+      "zh": "四组正确数为334、329、331、330，分母均350。PT/PT与EN/EN不一致对为8比4，复算汇总精确p=0.3877；该检验不是等效性检验。T3与T4在本集合全对；PT/PT置信度≥0.85保留285/350，其中283正确。该切片是描述统计，尚未验证为部署阈值。"
+    },
+    "source_section": "Complete README and METHOD; case keys, frozen questions, results.json and crossover-results.json; independent cached-row recount.",
+    "source": "https://github.com/md-augustolinhares/jev-polyglot/blob/2cd60dc948d654b3f7ed5db8a7a0d489813197a9/METHOD.md"
   }
 ]

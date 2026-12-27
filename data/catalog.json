@@ -23042,5 +23042,87 @@
     "evidence": "Original arXiv Atom metadata and abstract",
     "review": "Original metadata and abstract reviewed 2026-12-26; detailed full-text audit pending.",
     "limitation": "Author-reported findings; no independent reproduction. Abstract-level review unless explicitly stated otherwise."
+  },
+  {
+    "id": "cyber-jev-bench",
+    "title": "Cyber-Jev-Bench: Cybersecurity Decision Benchmark",
+    "short": "Cyber-Jev-Bench",
+    "kind": "Project",
+    "url": "https://github.com/inclusionAI/cyber-jev-bench",
+    "code": "https://github.com/inclusionAI/cyber-jev-bench",
+    "date": "2026-12-24",
+    "updated": "2026-12-27",
+    "added": "2026-12-27",
+    "authors": [
+      "Ant AI Security Lab"
+    ],
+    "author_kind": "credited-author",
+    "target": "mixed",
+    "categories": [
+      "applications/agents",
+      "applications/intrusion",
+      "applications/access",
+      "trustworthiness/reliability"
+    ],
+    "contributions": [
+      "benchmark",
+      "evaluation",
+      "tool"
+    ],
+    "brief_en": "Publishes separate text and vision cybersecurity leaderboards with 127 and 60 models. Jev 1.16 scores 67.49 and ranks 20th on the text Security Index; aggregate arithmetic is verifiable, while evaluation items, labels and individual predictions remain private.",
+    "summary": "Publishes separate text and vision cybersecurity leaderboards with 127 and 60 models. Jev 1.16 scores 67.49 and ranks 20th on the text Security Index; aggregate arithmetic is verifiable, while evaluation items, labels and individual predictions remain private.",
+    "brief_zh": "发布文本与视觉网络安全决策榜，分别含127和60个模型。Jev 1.16在文本安全指数中得67.49、排名第20；汇总计算可核验，但题目、标签和逐题预测未公开。",
+    "summary_zh": "发布文本与视觉网络安全决策榜，分别含127和60个模型。Jev 1.16在文本安全指数中得67.49、排名第20；汇总计算可核验，但题目、标签和逐题预测未公开。",
+    "datasets": [
+      "Cyber-Jev-Bench V1.0 (private evaluation items)"
+    ],
+    "theme": "Cybersecurity",
+    "scope": "Jev",
+    "schema_version": 2,
+    "version": "f149886508852a7426ec823364d60275581e8b7e",
+    "evidence": "Original repository README, method/data documentation and published result files",
+    "review": "Reviewed README, DATA.md, SCORING.md and license on 2026-12-27; independently checked 187 aggregate records, core means, 80/20 indices and ranks. No benchmark code or model calls executed.",
+    "limitation": "Private task content and predictions prevent independent item-level reproduction, leakage assessment and uncertainty estimation. Text and vision tracks differ; Security Index is chance-adjusted, not raw accuracy. MITNC-1.0 is not standard MIT.",
+    "license": "MITNC-1.0 (source-available, use restrictions)"
+  },
+  {
+    "id": "jev-polyglot-pt-en",
+    "title": "Does Jev Speak Portuguese?",
+    "short": "Jev Portuguese/English audit",
+    "kind": "Project",
+    "url": "https://github.com/md-augustolinhares/jev-polyglot",
+    "code": "https://github.com/md-augustolinhares/jev-polyglot",
+    "date": "2026-12-26",
+    "updated": "2026-12-26",
+    "added": "2026-12-27",
+    "authors": [
+      "Augusto Linhares Rezende Soares"
+    ],
+    "author_kind": "credited-author",
+    "target": "hosted",
+    "categories": [
+      "trustworthiness/reliability",
+      "applications/agents"
+    ],
+    "contributions": [
+      "evaluation",
+      "benchmark",
+      "dataset"
+    ],
+    "brief_en": "Tests pinned Jev 1.16 on paired Portuguese/English agent decisions with a later label-language crossover. Published rows reproduce 95.4% PT/PT and 94.3% EN/EN accuracy; the small synthetic sample and nonsignificant paired difference do not establish language equivalence or general guardrail safety.",
+    "summary": "Tests pinned Jev 1.16 on paired Portuguese/English agent decisions with a later label-language crossover. Published rows reproduce 95.4% PT/PT and 94.3% EN/EN accuracy; the small synthetic sample and nonsignificant paired difference do not establish language equivalence or general guardrail safety.",
+    "brief_zh": "以固定Jev 1.16评估葡英配对Agent决策，并追加标签语言交叉测试。公开记录复算得到PT/PT 95.4%、EN/EN 94.3%；小型合成样本中的配对差异不显著，不能据此证明语言等效或通用护栏安全。",
+    "summary_zh": "以固定Jev 1.16评估葡英配对Agent决策，并追加标签语言交叉测试。公开记录复算得到PT/PT 95.4%、EN/EN 94.3%；小型合成样本中的配对差异不显著，不能据此证明语言等效或通用护栏安全。",
+    "datasets": [
+      "Jev Polyglot PT-BR/EN paired cases"
+    ],
+    "theme": "Reliability",
+    "scope": "Jev",
+    "schema_version": 2,
+    "version": "2cd60dc948d654b3f7ed5db8a7a0d489813197a9",
+    "evidence": "Original repository README, method/data documentation and published result files",
+    "review": "Reviewed complete README/METHOD, frozen questions, cases and both 300-call result files on 2026-12-27; independently recounted four conditions, confidence slices and reported exact McNemar value without calling a model or executing repository code.",
+    "limitation": "Author-created cases and PT-to-EN translations; one model version and run per condition. Crossover designed after initial results. Three decisions share each request, so pooled decisions are dependent; nonsignificance is not equivalence. Claimed preregistration chronology not independently established.",
+    "license": "MIT"
   }
 ]

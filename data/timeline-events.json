@@ -1307,5 +1307,19 @@
     "date": "2026-11-01",
     "basis": "repository-created",
     "source": "https://github.com/derriktrace/mailsec"
+  },
+  {
+    "id": "cyber-jev-bench",
+    "kind": "Project",
+    "date": "2026-12-24",
+    "basis": "repository-created",
+    "source": "https://github.com/inclusionAI/cyber-jev-bench"
+  },
+  {
+    "id": "jev-polyglot-pt-en",
+    "kind": "Project",
+    "date": "2026-12-26",
+    "basis": "repository-created",
+    "source": "https://github.com/md-augustolinhares/jev-polyglot"
   }
 ]

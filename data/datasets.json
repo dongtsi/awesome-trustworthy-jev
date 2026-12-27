@@ -800,5 +800,17 @@
     "type": "dataset",
     "checked": "2026-12-26",
     "verification": "Official dataset card reached through arXiv:2507.10854. HTML/URL pairs; CC BY 4.0, anti-phishing research use. Paper uses a balanced 2,500-page subset; dataset files not downloaded."
+  },
+  "Cyber-Jev-Bench V1.0 (private evaluation items)": {
+    "url": "https://github.com/inclusionAI/cyber-jev-bench/blob/f149886508852a7426ec823364d60275581e8b7e/docs/DATA.md",
+    "type": "benchmark",
+    "checked": "2026-12-27",
+    "verification": "Official data guide and leaderboard records. Evaluation items/labels/predictions private; only aggregate results and tools public; MITNC-1.0 restrictions."
+  },
+  "Jev Polyglot PT-BR/EN paired cases": {
+    "url": "https://github.com/md-augustolinhares/jev-polyglot/tree/2cd60dc948d654b3f7ed5db8a7a0d489813197a9/data",
+    "type": "dataset",
+    "checked": "2026-12-27",
+    "verification": "Official repository case files, keys and result artifacts retrieved at pinned commit; MIT license."
   }
 }
