@@ -2193,5 +2193,26 @@
     },
     "source_section": "Complete README and METHOD; case keys, frozen questions, results.json and crossover-results.json; independent cached-row recount.",
     "source": "https://github.com/md-augustolinhares/jev-polyglot/blob/2cd60dc948d654b3f7ed5db8a7a0d489813197a9/METHOD.md"
+  },
+  {
+    "id": "system-one-playground",
+    "category": "trustworthiness/reliability",
+    "datasets": [
+      "System One Playground seeded benchmark slices"
+    ],
+    "data_role": {
+      "en": "Nine seeded slices (seed 7), manifest size 200 each; the September 27 run uses 100 items per slice. Sources include Banking77 (10/77-way), prompt-injections, PubMedQA, MASSIVE, AG News, emotion, SST-5 and SMS spam. The checked injection slice has 98 positive and 102 negative labels.",
+      "zh": "九组种子7固定切片，清单每组200条；9月27日实验每组用100条。来源为Banking77的10/77类任务、prompt-injections、PubMedQA、MASSIVE、AG News、emotion、SST-5及SMS spam。本轮核对注入切片为98正例、102负例。"
+    },
+    "design": {
+      "en": "One local engine at a time on an M1 Max 32 GB; original September package/weight versions, separate from current pins. Accuracy counts errors as wrong; ten-bin ECE and distribution-sum Brier exclude errors. Auto@95 scans labeled confidence-ranked prefixes rather than validating a held-out threshold.",
+      "zh": "在32GB M1 Max上逐个运行本地引擎；使用9月的包及权重版本，与当前固定版本分开。准确率将调用错误算错，十箱ECE和概率分布平方差之和Brier排除调用错误。Auto@95在已知标签的置信排序前缀中选择覆盖率，并非留出阈值验证。"
+    },
+    "reading": {
+      "en": "Authors report rounded nine-task mean accuracy of 80% for Decider 2B/4B versus 72% for the plain Qwen3.5-4B control. Injection accuracy is 78% for Laya English versus 76% for word overlap. These small historical samples do not establish current rankings, statistical superiority or Jev performance; hosted proxy memory is not model memory.",
+      "zh": "作者报告Decider 2B/4B九任务平均准确率四舍五入为80%，普通Qwen3.5-4B对照为72%；注入检测Laya English为78%，词重叠基线76%。这些小型历史样本不证明当前排名、显著优势或Jev性能；托管代理内存也不是模型内存。"
+    },
+    "source_section": "README; docs/landscape.md local-results section; docs/metrics.md; benchmark runbook; datasets manifest; gateway/src/gateway/scoring.py (static review).",
+    "source": "https://github.com/jeffclimbsbikes/system-one-playground/blob/3ce4a2937ac5d3ec4005a896963cc4823d039e3a/docs/landscape.md"
   }
 ]

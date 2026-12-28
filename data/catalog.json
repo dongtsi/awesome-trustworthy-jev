@@ -23124,5 +23124,46 @@
     "review": "Reviewed complete README/METHOD, frozen questions, cases and both 300-call result files on 2026-12-27; independently recounted four conditions, confidence slices and reported exact McNemar value without calling a model or executing repository code.",
     "limitation": "Author-created cases and PT-to-EN translations; one model version and run per condition. Crossover designed after initial results. Three decisions share each request, so pooled decisions are dependent; nonsignificance is not equivalence. Claimed preregistration chronology not independently established.",
     "license": "MIT"
+  },
+  {
+    "id": "system-one-playground",
+    "title": "System One Playground",
+    "short": "System One Playground",
+    "kind": "Project",
+    "url": "https://github.com/jeffclimbsbikes/system-one-playground",
+    "code": "https://github.com/jeffclimbsbikes/system-one-playground",
+    "date": "2026-09-27",
+    "updated": "2026-12-28",
+    "added": "2026-12-28",
+    "authors": [
+      "Jeff Aronhalt"
+    ],
+    "author_kind": "credited-author",
+    "target": "mixed",
+    "categories": [
+      "trustworthiness/reliability",
+      "trustworthiness/security",
+      "foundations/inference"
+    ],
+    "contributions": [
+      "tool",
+      "evaluation",
+      "benchmark"
+    ],
+    "brief_en": "Compares local and hosted decision engines on accuracy, calibration, latency and memory, including prompt-injection detection. Published September 2026 results use older local model versions and contain no Jev run; current engine support is not a fresh benchmark.",
+    "summary": "Compares local and hosted decision engines on accuracy, calibration, latency and memory, including prompt-injection detection. Published September 2026 results use older local model versions and contain no Jev run; current engine support is not a fresh benchmark.",
+    "brief_zh": "统一比较本地与托管决策引擎的准确率、校准、延迟及内存，包含提示注入检测。公开的2026年9月结果使用旧版本本地模型，未包含Jev实测；当前支持的引擎不能视为已重新评测。",
+    "summary_zh": "统一比较本地与托管决策引擎的准确率、校准、延迟及内存，包含提示注入检测。公开的2026年9月结果使用旧版本本地模型，未包含Jev实测；当前支持的引擎不能视为已重新评测。",
+    "datasets": [
+      "System One Playground seeded benchmark slices"
+    ],
+    "theme": "Reliability",
+    "scope": "Jev",
+    "schema_version": 2,
+    "version": "3ce4a2937ac5d3ec4005a896963cc4823d039e3a",
+    "license": "MIT (code); benchmark slices retain source licenses",
+    "evidence": "Original README, benchmark/method documentation, dataset manifest, pinned engine configuration and scoring source",
+    "review": "Reviewed documentation and scoring implementation at pinned commit on 2026-12-28. Checked the 200-row prompt-injection slice and aggregate table arithmetic. No candidate code or models executed.",
+    "limitation": "September 27 measurements cover older local versions on one M1 Max, with 100 items per dataset and no Jev result. Auto@95 selects an empirical confidence-ranked prefix on the evaluated labels, can split tied scores, and provides no held-out risk guarantee. Errors are excluded from calibration metrics; hosted memory measures the proxy."
   }
 ]

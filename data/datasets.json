@@ -812,5 +812,11 @@
     "type": "dataset",
     "checked": "2026-12-27",
     "verification": "Official repository case files, keys and result artifacts retrieved at pinned commit; MIT license."
+  },
+  "System One Playground seeded benchmark slices": {
+    "url": "https://github.com/jeffclimbsbikes/system-one-playground/blob/3ce4a2937ac5d3ec4005a896963cc4823d039e3a/datasets/README.md",
+    "type": "benchmark",
+    "checked": "2026-12-28",
+    "verification": "Original slice documentation and index verified; pinned prompt-injection JSONL has 200 rows (98 positive, 102 negative). Five source-licensed slices are bundled; four require source retrieval. Sampling procedure and all source labels not independently reproduced."
   }
 }
