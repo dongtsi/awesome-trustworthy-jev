@@ -23165,5 +23165,86 @@
     "evidence": "Original README, benchmark/method documentation, dataset manifest, pinned engine configuration and scoring source",
     "review": "Reviewed documentation and scoring implementation at pinned commit on 2026-12-28. Checked the 200-row prompt-injection slice and aggregate table arithmetic. No candidate code or models executed.",
     "limitation": "September 27 measurements cover older local versions on one M1 Max, with 100 items per dataset and no Jev result. Auto@95 selects an empirical confidence-ranked prefix on the evaluated labels, can split tied scores, and provides no held-out risk guarantee. Errors are excluded from calibration metrics; hosted memory measures the proxy."
+  },
+  {
+    "id": "2612.45280",
+    "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
+    "date": "2026-12-28",
+    "updated": "2026-12-28",
+    "version": "2612.45280v1",
+    "authors": [
+      "Kavya Saluja",
+      "Ehsan Aghazadeh",
+      "Hossein Pishro-Nik"
+    ],
+    "short": "Hidden-error autonomy budgets",
+    "kind": "Paper",
+    "url": "https://arxiv.org/abs/2612.45280",
+    "pdf": "https://arxiv.org/pdf/2612.45280v1",
+    "doi": "10.48550/arXiv.2612.45280",
+    "added": "2026-12-29",
+    "target": "mixed",
+    "categories": [
+      "trustworthiness/safety",
+      "applications/agents"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Derives audit and reserve requirements for agents with hidden errors. Jev and Kev-9B replays show how review effort and loss budgets govern safe automation after distribution changes.",
+    "summary": "Derives audit and reserve requirements for agents with hidden errors. Jev and Kev-9B replays show how review effort and loss budgets govern safe automation after distribution changes.",
+    "brief_zh": "推导错误不可见时Agent所需的随机审计与预算储备，借助Jev和Kev-9B回放分析分布变化后的安全自动化率与人工复核成本。",
+    "summary_zh": "推导错误不可见时Agent所需的随机审计与预算储备，借助Jev和Kev-9B回放分析分布变化后的安全自动化率与人工复核成本。",
+    "theme": "Reliability",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [
+      "Hidden-error autonomy replay decisions"
+    ],
+    "evidence": "Original arXiv v1 PDF, metadata and specified experimental sections",
+    "review": "Methods, experimental design and limitations reviewed 2026-12-29; mathematical proofs and raw experimental artifacts not independently audited.",
+    "limitation": "Author-reported replay results; no independent model reproduction."
+  },
+  {
+    "id": "2612.43458",
+    "title": "Decision Models in Web Crawling: A Case Study on Low-Resource Languages",
+    "date": "2026-12-27",
+    "updated": "2026-12-27",
+    "version": "2612.43458v1",
+    "authors": [
+      "Michael Dinzinger",
+      "Kanishka Ghosh Dastidar",
+      "Michael Granitzer"
+    ],
+    "short": "Decision-model ranking and cost",
+    "kind": "Paper",
+    "url": "https://arxiv.org/abs/2612.43458",
+    "pdf": "https://arxiv.org/pdf/2612.43458v1",
+    "doi": "10.48550/arXiv.2612.43458",
+    "added": "2026-12-29",
+    "target": "mixed",
+    "categories": [
+      "foundations/inference",
+      "trustworthiness/reliability"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "On GlotCrawl-60, Jev and Decider improve link ranking chiefly where cheap language cues are absent. Most harvest gains over an adaptive cheap scorer arise early in the replay.",
+    "summary": "On GlotCrawl-60, Jev and Decider improve link ranking chiefly where cheap language cues are absent. Most harvest gains over an adaptive cheap scorer arise early in the replay.",
+    "brief_zh": "在GlotCrawl-60中，Jev与Decider主要改善缺少廉价语言线索的链接排序；相对自适应低成本评分器的抓取收益主要形成于回放早期。",
+    "summary_zh": "在GlotCrawl-60中，Jev与Decider主要改善缺少廉价语言线索的链接排序；相对自适应低成本评分器的抓取收益主要形成于回放早期。",
+    "theme": "Foundations",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [
+      "GlotCrawl-60"
+    ],
+    "evidence": "Original arXiv v1 PDF, metadata and specified experimental sections",
+    "review": "Methods, experimental design and limitations reviewed 2026-12-29; mathematical proofs and raw experimental artifacts not independently audited.",
+    "limitation": "Author-reported replay results; no independent model reproduction.",
+    "code": "https://github.com/AAIRE-Agents-AI-and-Retrieval/s1models-lrl-crawling"
   }
 ]

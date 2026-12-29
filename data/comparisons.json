@@ -2214,5 +2214,47 @@
     },
     "source_section": "README; docs/landscape.md local-results section; docs/metrics.md; benchmark runbook; datasets manifest; gateway/src/gateway/scoring.py (static review).",
     "source": "https://github.com/jeffclimbsbikes/system-one-playground/blob/3ce4a2937ac5d3ec4005a896963cc4823d039e3a/docs/landscape.md"
+  },
+  {
+    "id": "2612.45280",
+    "category": "trustworthiness/safety",
+    "datasets": [
+      "Hidden-error autonomy replay decisions"
+    ],
+    "data_role": {
+      "en": "335,042 Jev 1.13 decisions; 31 benchmarks, 46 task heads. Kev-9B provides a second-model evaluation.",
+      "zh": "335,042条Jev 1.13决策，涵盖31个基准、46个任务输出头；另评估Kev-9B。"
+    },
+    "design": {
+      "en": "Default impact 1, per-step allowance 0.02, risk 0.05, audit rate 0.05; 12 easy-to-hard pairs with 6,000 decisions each and matched controls. Jev pair selection is exploratory.",
+      "zh": "默认损失权重1、每步预算0.02、风险水平0.05、审计率0.05；12组由易到难的6,000条决策流及匹配对照。Jev任务对依据已有错误率选取，属于探索性压力测试。"
+    },
+    "reading": {
+      "en": "At reserve 160, the exact mixture acts on 50% versus 8% for the audit guard. Guarantees assume known impacts and secret random audits; escalation is treated as harmless. Frequencies concern fixed replay streams.",
+      "zh": "初始储备160时，精确混合守卫自动执行50%，审计守卫为8%。保证依赖已知损失权重和保密随机审计，并将升级复核视为无害；频率针对固定回放流。"
+    },
+    "source_section": "Sections 2, 6, 8; Appendix G.1 and G.5; selected experimental audit, not complete proof verification.",
+    "source": "https://arxiv.org/html/2612.45280v1"
+  },
+  {
+    "id": "2612.43458",
+    "category": "foundations/inference",
+    "datasets": [
+      "GlotCrawl-60"
+    ],
+    "data_role": {
+      "en": "20 development and 40 test languages; fixed web snapshots, shared seeds and request budgets.",
+      "zh": "20种开发语言、40种测试语言；固定网页快照，共用种子和请求预算。"
+    },
+    "design": {
+      "en": "Jev 1.14.0 and Decider v1.2 versus rules, BFS and gradient-boosted scorers. One replay per language; 14 Holm-adjusted comparisons.",
+      "zh": "Jev 1.14.0和Decider v1.2对照规则、BFS及梯度提升评分器；每语言一次回放，14项比较进行Holm校正。"
+    },
+    "reading": {
+      "en": "Median harvest/BFS: Jev 1.38, Decider 1.34, learning scorer 1.33. Jev versus learning scorer: adjusted p=0.11. Live checks cover only BFS and learning scorer, not decision models.",
+      "zh": "相对BFS的收获中位数：Jev 1.38、Decider 1.34、自适应评分器1.33；Jev与自适应评分器校正后p=0.11。在线检查只覆盖BFS和自适应评分器，未覆盖决策模型。"
+    },
+    "source_section": "Sections 3–8; Tables 1–2. Budget wording differs between Sections 4 and 7; raw configuration audit pending.",
+    "source": "https://arxiv.org/html/2612.43458v1"
   }
 ]

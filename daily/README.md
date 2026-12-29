@@ -2,6 +2,14 @@
 
 Grouped by first public publication date.
 
+## 2026-12-28
+
+- [The Cost of Autonomy for AI Agents with Hidden Errors](https://arxiv.org/abs/2612.45280) — Derives audit and reserve requirements for agents with hidden errors. Jev and Kev-9B replays show how review effort and loss budgets govern safe automation after distribution changes. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.45280v1)
+
+## 2026-12-27
+
+- [Decision Models in Web Crawling: A Case Study on Low-Resource Languages](https://arxiv.org/abs/2612.43458) — On GlotCrawl-60, Jev and Decider improve link ranking chiefly where cheap language cues are absent. Most harvest gains over an adaptive cheap scorer arise early in the replay. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.43458v1) · [Code](https://github.com/AAIRE-Agents-AI-and-Retrieval/s1models-lrl-crawling)
+
 ## 2026-12-24
 
 - [Auditing LLM-as-a-Judge Biases in Decision Models](https://arxiv.org/abs/2612.41429) — Audits seven judging biases across 20 decision models and compares 19 open models with their backbones. Training attenuates cue effects but leaves answer-order and authority sensitivity; an incorrect authority cue reduces financial-question accuracy from 79% to 53%. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.41429v1)

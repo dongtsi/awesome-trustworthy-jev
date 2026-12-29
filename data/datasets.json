@@ -818,5 +818,17 @@
     "type": "benchmark",
     "checked": "2026-12-28",
     "verification": "Original slice documentation and index verified; pinned prompt-injection JSONL has 200 rows (98 positive, 102 negative). Five source-licensed slices are bundled; four require source retrieval. Sampling procedure and all source labels not independently reproduced."
+  },
+  "Hidden-error autonomy replay decisions": {
+    "url": "https://arxiv.org/abs/2612.45280",
+    "type": "paper",
+    "checked": "2026-12-29",
+    "verification": "Paper Appendix G.1: 335,042 Jev 1.13 decisions across 31 benchmark datasets and 46 deployment heads. Research-only response data are not redistributed; paper-level provenance."
+  },
+  "GlotCrawl-60": {
+    "url": "https://github.com/AAIRE-Agents-AI-and-Retrieval/s1models-lrl-crawling",
+    "type": "dataset",
+    "checked": "2026-12-29",
+    "verification": "Author repository README and paper verified: 20 development/40 test languages. Research-only gated text data. Paper links HF aaire/GlotCrawl-60, repository links anonymousaccount/GlotCrawl-60; dataset-card access and namespace reconciliation pending. Verified repository used as landing page."
   }
 }

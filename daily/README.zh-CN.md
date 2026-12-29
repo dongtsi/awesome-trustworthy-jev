@@ -2,6 +2,14 @@
 
 按论文首次公开发表日期排列。
 
+## 2026-12-28
+
+- [The Cost of Autonomy for AI Agents with Hidden Errors](https://arxiv.org/abs/2612.45280) — 推导错误不可见时Agent所需的随机审计与预算储备，借助Jev和Kev-9B回放分析分布变化后的安全自动化率与人工复核成本。 `评测` · [PDF](https://arxiv.org/pdf/2612.45280v1)
+
+## 2026-12-27
+
+- [Decision Models in Web Crawling: A Case Study on Low-Resource Languages](https://arxiv.org/abs/2612.43458) — 在GlotCrawl-60中，Jev与Decider主要改善缺少廉价语言线索的链接排序；相对自适应低成本评分器的抓取收益主要形成于回放早期。 `评测` · [PDF](https://arxiv.org/pdf/2612.43458v1) · [代码](https://github.com/AAIRE-Agents-AI-and-Retrieval/s1models-lrl-crawling)
+
 ## 2026-12-24
 
 - [Auditing LLM-as-a-Judge Biases in Decision Models](https://arxiv.org/abs/2612.41429) — 在20个决策模型上审计七类裁判偏差，并将19个开放模型与其基座配对比较。训练减弱提示效应，但选项顺序和权威线索影响仍突出；错误权威线索使金融题准确率从79%降至53%。 `评测` · [PDF](https://arxiv.org/pdf/2612.41429v1)

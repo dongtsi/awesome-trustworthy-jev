@@ -6,6 +6,20 @@
     <description>Jev research papers, ordered by first public publication date.</description>
     <language>en</language>
     <item>
+      <title>The Cost of Autonomy for AI Agents with Hidden Errors</title>
+      <link>https://arxiv.org/abs/2612.45280</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45280#publication</guid>
+      <description>Derives audit and reserve requirements for agents with hidden errors. Jev and Kev-9B replays show how review effort and loss budgets govern safe automation after distribution changes.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Decision Models in Web Crawling: A Case Study on Low-Resource Languages</title>
+      <link>https://arxiv.org/abs/2612.43458</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.43458#publication</guid>
+      <description>On GlotCrawl-60, Jev and Decider improve link ranking chiefly where cheap language cues are absent. Most harvest gains over an adaptive cheap scorer arise early in the replay.</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Auditing LLM-as-a-Judge Biases in Decision Models</title>
       <link>https://arxiv.org/abs/2612.41429</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.41429#publication</guid>
@@ -1389,20 +1403,6 @@
       <link>https://zenodo.org/records/23179064</link>
       <guid isPermaLink="false">https://zenodo.org/records/23179064#publication</guid>
       <description>Audits exact probability targets and human disagreement: normalized Noul better tracks stated base rates, while per-task calibration narrows the gap on human-vote distributions.</description>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>From Probabilities to Decisions: Search and Multi-Teacher Distillation with Jev</title>
-      <link>https://arxiv.org/abs/2610.09188</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.09188#publication</guid>
-      <description>Distills Jev and Qwen pairwise probabilities into small evaluators; matched-budget chess gains replicate, while retrieval gains remain uncertain.</description>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Agent in a Bottle: Can LLM Agents Turn Their Capabilities Into Cheap, Scalable Artifacts?</title>
-      <link>https://arxiv.org/abs/2610.08775</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.08775#publication</guid>
-      <description>Benchmarks agents that build reusable artifacts for large workloads; most runs lose quality relative to zero-shot calls, while selected artifacts approach Jev at lower projected API cost.</description>
       <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
