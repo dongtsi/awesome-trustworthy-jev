@@ -830,5 +830,11 @@
     "type": "dataset",
     "checked": "2026-12-29",
     "verification": "Author repository README and paper verified: 20 development/40 test languages. Research-only gated text data. Paper links HF aaire/GlotCrawl-60, repository links anonymousaccount/GlotCrawl-60; dataset-card access and namespace reconciliation pending. Verified repository used as landing page."
+  },
+  "Tool-result format validation fixtures": {
+    "url": "https://github.com/kofoworola/jev-format-study",
+    "type": "dataset",
+    "checked": "2026-12-30",
+    "verification": "Author repository, analysis plan and study config inspected. Synthetic fixtures derived from API shapes: 520 development cases, 1,300 test cases, 35 actions across 10 apps; held-out test uses 25 actions, including three held-out apps. Repository code license does not replace upstream API-spec licenses."
   }
 }

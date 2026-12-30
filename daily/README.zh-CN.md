@@ -4,10 +4,12 @@
 
 ## 2026-12-28
 
+- [A Second Look at System One: What Reranking Benchmarks Miss](https://arxiv.org/abs/2612.45640) — 审查Jev、Kev与Decider评测中的缺失相关性标注和提示词敏感性。缩小评分差距不能单独证明补标准确；任务措辞也会改变多跳证据排序。 `评测` · [PDF](https://arxiv.org/pdf/2612.45640v1)
 - [The Cost of Autonomy for AI Agents with Hidden Errors](https://arxiv.org/abs/2612.45280) — 推导错误不可见时Agent所需的随机审计与预算储备，借助Jev和Kev-9B回放分析分布变化后的安全自动化率与人工复核成本。 `评测` · [PDF](https://arxiv.org/pdf/2612.45280v1)
 
 ## 2026-12-27
 
+- [Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation](https://arxiv.org/abs/2612.46346) — 在合成的正确与错误回复上测试64种工具结果格式。可读数值提高Jev校验准确率，并使用留出动作和应用评估；收益仍依赖植入错误的分布。 `评测` · [PDF](https://arxiv.org/pdf/2612.46346v1) · [代码](https://github.com/kofoworola/jev-format-study)
 - [Decision Models in Web Crawling: A Case Study on Low-Resource Languages](https://arxiv.org/abs/2612.43458) — 在GlotCrawl-60中，Jev与Decider主要改善缺少廉价语言线索的链接排序；相对自适应低成本评分器的抓取收益主要形成于回放早期。 `评测` · [PDF](https://arxiv.org/pdf/2612.43458v1) · [代码](https://github.com/AAIRE-Agents-AI-and-Retrieval/s1models-lrl-crawling)
 
 ## 2026-12-24

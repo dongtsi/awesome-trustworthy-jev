@@ -9488,12 +9488,12 @@
     "url": "https://docs.typesafe.ai/concepts/system-one.md",
     "pdf": "",
     "code": "",
-    "version": "",
-    "summary": "Official interface documentation and deployment guidance.",
-    "summary_zh": "",
-    "limitation": "官方材料说明接口契约；不能替代独立安全评测。",
-    "evidence": "Vendor",
-    "review": "Source archived",
+    "version": "033bb58e816f43b80443f981f42f7a5cbd0363f6496aff2de2556fab659f3d6d",
+    "summary": "Defines System One as typed judgments whose probabilities feed deterministic application decisions. Independent questions use Choice, Score, Noul or Box; calibration concerns groups of predictions, not a guarantee for each answer.",
+    "summary_zh": "将System One定义为输出类型化判断的模型，其概率供确定性应用逻辑决策。独立问题使用Choice、Score、Noul或Box；校准描述一组预测的频率关系，不保证每次回答正确。",
+    "limitation": "Vendor documentation; examples and calibration statements are not independent deployment validation.",
+    "evidence": "Original official Markdown inspected 2026-12-30",
+    "review": "Official text and related pages checked 2026-12-30; publication/revision dates unknown. No paid API call or independent performance validation.",
     "target": "hosted",
     "classification_basis": "Official source category",
     "categories": [
@@ -9503,8 +9503,8 @@
       "documentation"
     ],
     "schema_version": 2,
-    "brief_en": "Official interface documentation and deployment guidance.",
-    "brief_zh": "",
+    "brief_en": "Defines System One as typed judgments whose probabilities feed deterministic application decisions. Independent questions use Choice, Score, Noul or Box; calibration concerns groups of predictions, not a guarantee for each answer.",
+    "brief_zh": "将System One定义为输出类型化判断的模型，其概率供确定性应用逻辑决策。独立问题使用Choice、Score、Noul或Box；校准描述一组预测的频率关系，不保证每次回答正确。",
     "datasets": [],
     "authors": [
       "TypeSafe"
@@ -10385,12 +10385,12 @@
     "url": "https://docs.typesafe.ai/models.md",
     "pdf": "",
     "code": "",
-    "version": "d9ef842d646804ae0bba38b3f1bbe6e3cbdee14a102a5183ab05e5819a4a6331",
-    "summary": "Documents Jev 1.16 (released December 16, 2026), 24-month LTSafe support, region-specific processing and opt-in 262k context. As checked December 26, jev-preview points to 1.16 while jev-latest remains 1.14; migration requires rechecking tuned thresholds.",
-    "summary_zh": "说明2026年12月16日发布的Jev 1.16、24个月LTSafe支持、区域处理端点及显式开启的262k上下文。12月26日核查时jev-preview指向1.16，jev-latest仍指向1.14；迁移需重新核验已调阈值。",
-    "limitation": "Vendor documentation checked 2026-12-26, not an account-level API or independent performance test. Aliases and prices may change.",
-    "evidence": "Original official Markdown and prior-snapshot difference",
-    "review": "Reviewed 2026-12-26: Read complete model documentation, aliases, retention statement, regional processing and lifecycle terms. No code or paid model calls executed; page publication/revision date unknown.",
+    "version": "77b5d7255a853151cffa0b65f27c8da98d7f6e12d822680f8111ae9037239d85",
+    "summary": "Documents Jev 1.16, 24-month LTSafe support, regional processing and opt-in 262k context. On December 30, jev-preview points to 1.16 and jev-latest to 1.14. Images and Box require a per-request TypeSafe-Danger-Zone-Images header and remain experimental.",
+    "summary_zh": "说明Jev 1.16、24个月LTSafe支持、区域处理及显式开启的262k上下文。12月30日jev-preview指向1.16，jev-latest指向1.14；图片与Box需逐请求发送TypeSafe-Danger-Zone-Images请求头，仍属实验功能。",
+    "limitation": "Vendor documentation; examples and calibration statements are not independent deployment validation.",
+    "evidence": "Original official Markdown inspected 2026-12-30",
+    "review": "Official text and related pages checked 2026-12-30; publication/revision dates unknown. No paid API call or independent performance validation.",
     "target": "hosted",
     "classification_basis": "Official source category",
     "categories": [
@@ -10400,8 +10400,8 @@
       "documentation"
     ],
     "schema_version": 2,
-    "brief_en": "Documents Jev 1.16 (released December 16, 2026), 24-month LTSafe support, region-specific processing and opt-in 262k context. As checked December 26, jev-preview points to 1.16 while jev-latest remains 1.14; migration requires rechecking tuned thresholds.",
-    "brief_zh": "说明2026年12月16日发布的Jev 1.16、24个月LTSafe支持、区域处理端点及显式开启的262k上下文。12月26日核查时jev-preview指向1.16，jev-latest仍指向1.14；迁移需重新核验已调阈值。",
+    "brief_en": "Documents Jev 1.16, 24-month LTSafe support, regional processing and opt-in 262k context. On December 30, jev-preview points to 1.16 and jev-latest to 1.14. Images and Box require a per-request TypeSafe-Danger-Zone-Images header and remain experimental.",
+    "brief_zh": "说明Jev 1.16、24个月LTSafe支持、区域处理及显式开启的262k上下文。12月30日jev-preview指向1.16，jev-latest指向1.14；图片与Box需逐请求发送TypeSafe-Danger-Zone-Images请求头，仍属实验功能。",
     "datasets": [],
     "authors": [
       "TypeSafe"
@@ -11051,23 +11051,23 @@
   },
   {
     "id": "r-0f2378b005",
-    "title": "TypeSafe · how-to-build-with-system-one",
-    "short": "TypeSafe · how-to-build-with-system-one",
+    "title": "TypeSafe · Best practices",
+    "short": "Jev best practices",
     "theme": "Official",
     "kind": "Official",
     "scope": "Jev",
     "date": "",
     "updated": "",
     "added": "2026-10-02",
-    "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md",
+    "url": "https://docs.typesafe.ai/best-practices.md",
     "pdf": "",
     "code": "",
-    "version": "",
-    "summary": "Describes workflows that keep control flow, deterministic computation and side effects in code while using Jev for narrow judgments. Structured state and criteria, independent batched questions, explicit composition and uncertainty routing support inspection; vendor speed and calibration claims are not independent validation.",
-    "summary_zh": "描述由代码控制流程、确定性计算与副作用，Jev仅负责狭窄判断的工作流。结构化状态与判据、独立批量问题、显式组合及不确定性路由便于检查；官方速度和校准主张不等于独立验证。",
-    "limitation": "官方材料说明接口契约；不能替代独立安全评测。",
-    "evidence": "Original official documentation inspected 2026-11-05",
-    "review": "Original official text and interface semantics verified 2026-11-05; page first-publication date unknown",
+    "version": "fe3f48e72b3633ef8da20e3e32f1c5be254aba1561ee04c3829d65f2e59dbc07",
+    "summary": "Organizes best practices around narrow judgments, task decomposition and structured state. Deterministic rules stay in code; independent model judgments are combined with explicit, risk-sensitive thresholds.",
+    "summary_zh": "将实践整理为狭窄判断、任务分解和结构化状态。确定性规则由代码处理，独立模型判断通过显式、与风险相匹配的阈值组合。",
+    "limitation": "Vendor documentation; examples and calibration statements are not independent deployment validation.",
+    "evidence": "Original official Markdown inspected 2026-12-30",
+    "review": "Official text and related pages checked 2026-12-30; publication/revision dates unknown. No paid API call or independent performance validation.",
     "target": "hosted",
     "classification_basis": "Official source category",
     "categories": [
@@ -11077,13 +11077,19 @@
       "documentation"
     ],
     "schema_version": 2,
-    "brief_en": "Describes workflows that keep control flow, deterministic computation and side effects in code while using Jev for narrow judgments. Structured state and criteria, independent batched questions, explicit composition and uncertainty routing support inspection; vendor speed and calibration claims are not independent validation.",
-    "brief_zh": "描述由代码控制流程、确定性计算与副作用，Jev仅负责狭窄判断的工作流。结构化状态与判据、独立批量问题、显式组合及不确定性路由便于检查；官方速度和校准主张不等于独立验证。",
+    "brief_en": "Organizes best practices around narrow judgments, task decomposition and structured state. Deterministic rules stay in code; independent model judgments are combined with explicit, risk-sensitive thresholds.",
+    "brief_zh": "将实践整理为狭窄判断、任务分解和结构化状态。确定性规则由代码处理，独立模型判断通过显式、与风险相匹配的阈值组合。",
     "datasets": [],
     "authors": [
       "TypeSafe"
     ],
-    "author_kind": "organization"
+    "author_kind": "organization",
+    "related_urls": [
+      "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md",
+      "https://docs.typesafe.ai/best-practices/judgments-not-decisions.md",
+      "https://docs.typesafe.ai/best-practices/decomposition.md",
+      "https://docs.typesafe.ai/best-practices/structure-state-and-questions.md"
+    ]
   },
   {
     "id": "r-0d72c58680",
@@ -23246,5 +23252,89 @@
     "review": "Methods, experimental design and limitations reviewed 2026-12-29; mathematical proofs and raw experimental artifacts not independently audited.",
     "limitation": "Author-reported replay results; no independent model reproduction.",
     "code": "https://github.com/AAIRE-Agents-AI-and-Retrieval/s1models-lrl-crawling"
+  },
+  {
+    "id": "2612.45640",
+    "title": "A Second Look at System One: What Reranking Benchmarks Miss",
+    "date": "2026-12-28",
+    "updated": "2026-12-28",
+    "version": "2612.45640v1",
+    "authors": [
+      "Michael Iannelli",
+      "Alan Ai"
+    ],
+    "short": "Reranking labels and prompt sensitivity",
+    "kind": "Paper",
+    "url": "https://arxiv.org/abs/2612.45640",
+    "pdf": "https://arxiv.org/pdf/2612.45640v1",
+    "doi": "10.48550/arXiv.2612.45640",
+    "added": "2026-12-30",
+    "target": "mixed",
+    "categories": [
+      "trustworthiness/reliability",
+      "foundations/inference"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Audits missing relevance labels and prompt sensitivity in Jev, Kev and Decider evaluations. Closing a score gap alone does not validate label repair; task wording also changes multi-hop evidence ranking.",
+    "summary": "Audits missing relevance labels and prompt sensitivity in Jev, Kev and Decider evaluations. Closing a score gap alone does not validate label repair; task wording also changes multi-hop evidence ranking.",
+    "brief_zh": "审查Jev、Kev与Decider评测中的缺失相关性标注和提示词敏感性。缩小评分差距不能单独证明补标准确；任务措辞也会改变多跳证据排序。",
+    "summary_zh": "审查Jev、Kev与Decider评测中的缺失相关性标注和提示词敏感性。缩小评分差距不能单独证明补标准确；任务措辞也会改变多跳证据排序。",
+    "theme": "Reliability",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [
+      "BEIR",
+      "MuSiQue"
+    ],
+    "evidence": "Original arXiv v1 PDF and metadata; selected methods, experimental results and limitations.",
+    "review": "Reviewed 2026-12-30. Selected experimental sections inspected; raw model runs not independently reproduced.",
+    "limitation": "Author-reported experiments; study-specific inputs and controls do not establish general deployment accuracy."
+  },
+  {
+    "id": "2612.46346",
+    "title": "Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation",
+    "date": "2026-12-27",
+    "updated": "2026-12-29",
+    "version": "2612.46346v1",
+    "authors": [
+      "Kofoworola David-Okesola"
+    ],
+    "short": "Tool-result formats for reply validation",
+    "kind": "Paper",
+    "url": "https://arxiv.org/abs/2612.46346",
+    "pdf": "https://arxiv.org/pdf/2612.46346v1",
+    "doi": "10.48550/arXiv.2612.46346",
+    "added": "2026-12-30",
+    "target": "mixed",
+    "categories": [
+      "trustworthiness/reliability",
+      "applications/agents"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Tests 64 tool-result formats on synthetic supported and erroneous replies. Human-readable values improve Jev validation accuracy, with held-out actions and apps; gains depend on the planted-error distribution.",
+    "summary": "Tests 64 tool-result formats on synthetic supported and erroneous replies. Human-readable values improve Jev validation accuracy, with held-out actions and apps; gains depend on the planted-error distribution.",
+    "brief_zh": "在合成的正确与错误回复上测试64种工具结果格式。可读数值提高Jev校验准确率，并使用留出动作和应用评估；收益仍依赖植入错误的分布。",
+    "summary_zh": "在合成的正确与错误回复上测试64种工具结果格式。可读数值提高Jev校验准确率，并使用留出动作和应用评估；收益仍依赖植入错误的分布。",
+    "theme": "Reliability",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [
+      "Tool-result format validation fixtures"
+    ],
+    "evidence": "Original arXiv v1 PDF and metadata; selected methods, experimental results and limitations.",
+    "review": "Reviewed 2026-12-30. Selected experimental sections inspected; raw model runs not independently reproduced. Earliest public date 2026-12-27 verified through DataCite Issued date of Zenodo version 25691507; concept DOI 25691506 links it and version 25738642 (2026-12-29). arXiv v1 is 2026-12-29. Same title and author; one catalog record.",
+    "limitation": "Author-reported experiments; study-specific inputs and controls do not establish general deployment accuracy.",
+    "code": "https://github.com/kofoworola/jev-format-study",
+    "related_urls": [
+      "https://doi.org/10.5281/zenodo.25691506",
+      "https://doi.org/10.5281/zenodo.25691507",
+      "https://doi.org/10.5281/zenodo.25738642"
+    ]
   }
 ]

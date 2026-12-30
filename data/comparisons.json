@@ -2256,5 +2256,48 @@
     },
     "source_section": "Sections 3–8; Tables 1–2. Budget wording differs between Sections 4 and 7; raw configuration audit pending.",
     "source": "https://arxiv.org/html/2612.43458v1"
+  },
+  {
+    "id": "2612.45640",
+    "category": "trustworthiness/reliability",
+    "datasets": [
+      "BEIR",
+      "MuSiQue"
+    ],
+    "data_role": {
+      "en": "Ten retrieval collections; eight audited for missing labels. MuSiQue uses 600 development questions and 600 held-out compositions.",
+      "zh": "10个检索集合，其中8个审核缺失标注；MuSiQue使用600个开发问题和600个留出组合问题。"
+    },
+    "design": {
+      "en": "BM25 top-100 reranking; label repair checked by masking known judgments. Multi-hop evaluation supplies all candidate evidence. Of 600 held-out compositions, 424 share constituent questions with development.",
+      "zh": "在BM25前100候选上重排，通过遮蔽已知标签检查补标准确性。多跳评测预先提供所有候选证据；600个留出组合中424个与开发集共享组成问题。"
+    },
+    "reading": {
+      "en": "A text-free placebo closes more of the score gap but overshoots hidden-label recovery by 38–41%, versus 2–4% for the model panel. Decider complete-chain recall@5 rises from 58.7% to 73.2% with development-selected wording.",
+      "zh": "无文本安慰剂缩小更多评分差距，但隐藏标签恢复过冲38–41%，模型评审组为2–4%。经开发集选词后，Decider完整证据链recall@5从58.7%升至73.2%。"
+    },
+    "source_section": "Selected Sections 3, 5, 7–8; label audit and multi-hop experiments. Not an end-to-end retrieval reproduction.",
+    "source": "https://arxiv.org/html/2612.45640v1"
+  },
+  {
+    "id": "2612.46346",
+    "category": "trustworthiness/reliability",
+    "datasets": [
+      "Tool-result format validation fixtures"
+    ],
+    "data_role": {
+      "en": "650 supported/error reply pairs in the 1,300-case test set; synthetic tool payloads from 25 held-out actions.",
+      "zh": "测试集为650对正确/错误回复，共1,300例，使用25个留出动作的合成工具载荷。"
+    },
+    "design": {
+      "en": "Six binary format factors yield 64 Jev conditions; threshold fixed at 0.5. Inference clusters by 25 actions with Holm correction; other models cover subsets. Plan committed before test generation, per author.",
+      "zh": "6个二元格式因子产生64种Jev条件，阈值固定0.5；按25个动作聚类推断并进行Holm校正，其他模型只测部分条件。作者称分析计划在测试生成前提交。"
+    },
+    "reading": {
+      "en": "Human-readable values have a 13.8-point main effect (95% CI 11.7–16.0). A preselected format reaches 98.6%; synthetic planted errors, English/London context and limited single-author review constrain generalization.",
+      "zh": "可读数值的主效应为13.8个百分点（95%区间11.7–16.0），预选格式达到98.6%。合成植错、英语/伦敦语境及有限的单作者审查限制外推。"
+    },
+    "source_section": "Methods, results and limitations; repository ANALYSIS_PLAN.md, config/study.yaml and REPORT.md. No raw-call reproduction.",
+    "source": "https://arxiv.org/html/2612.46346v1"
   }
 ]

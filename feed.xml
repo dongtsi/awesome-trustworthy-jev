@@ -6,11 +6,25 @@
     <description>Jev research papers, ordered by first public publication date.</description>
     <language>en</language>
     <item>
+      <title>A Second Look at System One: What Reranking Benchmarks Miss</title>
+      <link>https://arxiv.org/abs/2612.45640</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45640#publication</guid>
+      <description>Audits missing relevance labels and prompt sensitivity in Jev, Kev and Decider evaluations. Closing a score gap alone does not validate label repair; task wording also changes multi-hop evidence ranking.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>The Cost of Autonomy for AI Agents with Hidden Errors</title>
       <link>https://arxiv.org/abs/2612.45280</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.45280#publication</guid>
       <description>Derives audit and reserve requirements for agents with hidden errors. Jev and Kev-9B replays show how review effort and loss budgets govern safe automation after distribution changes.</description>
       <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation</title>
+      <link>https://arxiv.org/abs/2612.46346</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.46346#publication</guid>
+      <description>Tests 64 tool-result formats on synthetic supported and erroneous replies. Human-readable values improve Jev validation accuracy, with held-out actions and apps; gains depend on the planted-error distribution.</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Decision Models in Web Crawling: A Case Study on Low-Resource Languages</title>
@@ -1390,20 +1404,6 @@
       <guid isPermaLink="false">https://arxiv.org/abs/2610.09683#publication</guid>
       <description>Tests confidence-based deferral from fast decision models to a slow visual reasoner; offline gains do not translate into Doom level completion.</description>
       <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Visual Jev Rewards: Reference-Bound Verification for Multi-Subject Image Generation</title>
-      <link>https://arxiv.org/abs/2610.09328</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.09328#publication</guid>
-      <description>Trains a local Qwen verifier for joint reference identity and image conditions, then averages binary probabilities as an image-generation reward.</description>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Calibrated Decisions Are Not Calibrated Probabilities: An Exact-Target Audit of Jev and Three Open Decision Models</title>
-      <link>https://zenodo.org/records/23179064</link>
-      <guid isPermaLink="false">https://zenodo.org/records/23179064#publication</guid>
-      <description>Audits exact probability targets and human disagreement: normalized Noul better tracks stated base rates, while per-task calibration narrows the gap on human-vote distributions.</description>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

@@ -4,10 +4,12 @@ Grouped by first public publication date.
 
 ## 2026-12-28
 
+- [A Second Look at System One: What Reranking Benchmarks Miss](https://arxiv.org/abs/2612.45640) — Audits missing relevance labels and prompt sensitivity in Jev, Kev and Decider evaluations. Closing a score gap alone does not validate label repair; task wording also changes multi-hop evidence ranking. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.45640v1)
 - [The Cost of Autonomy for AI Agents with Hidden Errors](https://arxiv.org/abs/2612.45280) — Derives audit and reserve requirements for agents with hidden errors. Jev and Kev-9B replays show how review effort and loss budgets govern safe automation after distribution changes. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.45280v1)
 
 ## 2026-12-27
 
+- [Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation](https://arxiv.org/abs/2612.46346) — Tests 64 tool-result formats on synthetic supported and erroneous replies. Human-readable values improve Jev validation accuracy, with held-out actions and apps; gains depend on the planted-error distribution. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.46346v1) · [Code](https://github.com/kofoworola/jev-format-study)
 - [Decision Models in Web Crawling: A Case Study on Low-Resource Languages](https://arxiv.org/abs/2612.43458) — On GlotCrawl-60, Jev and Decider improve link ranking chiefly where cheap language cues are absent. Most harvest gains over an adaptive cheap scorer arise early in the replay. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.43458v1) · [Code](https://github.com/AAIRE-Agents-AI-and-Retrieval/s1models-lrl-crawling)
 
 ## 2026-12-24
