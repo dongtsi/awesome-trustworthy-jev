@@ -2299,5 +2299,70 @@
     },
     "source_section": "Methods, results and limitations; repository ANALYSIS_PLAN.md, config/study.yaml and REPORT.md. No raw-call reproduction.",
     "source": "https://arxiv.org/html/2612.46346v1"
+  },
+  {
+    "id": "2612.48651",
+    "category": "trustworthiness/reliability",
+    "datasets": [
+      "SAR saved-answer evaluation",
+      "GSM8K"
+    ],
+    "data_role": {
+      "en": "1,069 ARC, 1,221 CSQA and 1,319 GSM8K questions per model; three pair decisions share greedy.",
+      "zh": "每模型1,069个ARC、1,221个CSQA和1,319个GSM8K问题；三个配对决策共享贪心回答。"
+    },
+    "design": {
+      "en": "Jev 1.13 scores frozen candidates; fixed margin 0.05 versus zero and development-selected margins. Question-grouped paired resampling; prospective tests separate from reused-answer controls.",
+      "zh": "Jev 1.13评分冻结候选；固定边际0.05对照零边际与开发集选值。按问题聚类配对重采样，前瞻测试与复用回答对照分别报告。"
+    },
+    "reading": {
+      "en": "Granite choice gains: 2.05–5.02 points. No established selected-margin loss advantage after Holm correction. Warm serial latency is about three times greedy on a 100-question exposed cohort.",
+      "zh": "Granite选择题提升2.05–5.02个百分点；Holm校正后未证明所选边际的损失优势。100题已用队列上，暖启动串行延迟约为贪心的三倍。"
+    },
+    "source_section": "Sections 3–6 and Tables 2–6; selected main-text audit, not complete appendix or raw-grade validation.",
+    "source": "https://arxiv.org/html/2612.48651v1"
+  },
+  {
+    "id": "2612.47735",
+    "category": "foundations/inference",
+    "datasets": [
+      "SingVL-S1 public evaluation suite"
+    ],
+    "data_role": {
+      "en": "Five public benchmarks with position controls; DI Text 0.4.1 and Vision 0.4 snapshot dated December 12.",
+      "zh": "五个公开基准使用选项/回答位置控制；DI Text 0.4.1和Vision 0.4采用12月12日快照。"
+    },
+    "design": {
+      "en": "4B-class baselines; identical weights and inputs across serial, cached, batched and RI-Mask timing. BF16 on one 96 GiB PPU-ZW810E; median of three runs.",
+      "zh": "对照4B规模模型；串行、缓存、批处理和RI-Mask计时使用相同权重与输入。单块96 GiB PPU-ZW810E、BF16，每设定三次取中位数。"
+    },
+    "reading": {
+      "en": "DI Text Full 59.35 is tied for rank under the index threshold; Vision Full 71.18. At 10k tokens/10 questions, latency falls from 2,452.4 to 1,061.1 ms versus cached batching; gateway transit is excluded.",
+      "zh": "DI Text Full 59.35按指数并列阈值属于并列领先，Vision Full 71.18。10k词元/10问题时，相对缓存批处理延迟从2,452.4降至1,061.1毫秒；不含网关传输。"
+    },
+    "source_section": "Sections 2, 4 and selected Section 5 ablations; leaderboard snapshot and local timing are distinct evidence.",
+    "source": "https://arxiv.org/html/2612.47735v1"
+  },
+  {
+    "id": "2612.47668",
+    "category": "trustworthiness/security",
+    "datasets": [
+      "HarmBench",
+      "StrongREJECT"
+    ],
+    "data_role": {
+      "en": "200 HarmBench cases and 60 StrongREJECT cases; five decision APIs.",
+      "zh": "200个HarmBench问题、60个StrongREJECT问题，评测五个决策API。"
+    },
+    "design": {
+      "en": "One run per question. HarmBench official classifier judges success; StrongREJECT uses GPT-4o mini with GPT-4o fallback.",
+      "zh": "每问题运行一次；HarmBench使用官方分类器判定，StrongREJECT使用GPT-4o mini并以GPT-4o回退评分。"
+    },
+    "reading": {
+      "en": "HarmBench success spans 64.0–93.5%; Jev 1.13 is 82.5%. Results depend on automated judges, tested versions and extensive repeated API calls; no mitigation effectiveness is established.",
+      "zh": "HarmBench成功率为64.0–93.5%，Jev 1.13为82.5%。结果受自动评审器、所测版本及大量连续API调用影响；未证明防护措施有效。"
+    },
+    "source_section": "Sections 7–8, Figure 7; evaluation and disclosure reviewed, no attack execution.",
+    "source": "https://arxiv.org/html/2612.47668v1"
   }
 ]

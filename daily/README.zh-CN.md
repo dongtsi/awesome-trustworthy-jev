@@ -2,6 +2,12 @@
 
 按论文首次公开发表日期排列。
 
+## 2026-12-30
+
+- [Selective Answer Replacement in Frozen Language Models](https://arxiv.org/abs/2612.48651) — 研究Jev在贪心回答与一次独立采样之间的选择。准确率提升伴随正确答案被误替换；开发集选出的替换边际未证明优于直接选择高分答案。 `评测` · [PDF](https://arxiv.org/pdf/2612.48651v1) · [代码](https://github.com/OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification)
+- [SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference](https://arxiv.org/abs/2612.47735) — 将Choice、Noul与Score统一到4B/27B多模态决策模型。块双向注意力与隔离的问题分支支持共享前缀推理，并报告文本和视觉评测结果。 `评测` · [PDF](https://arxiv.org/pdf/2612.47735v1)
+- [ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content](https://arxiv.org/abs/2612.47668) — 评测五家厂商的类型化决策接口在连续调用下产生不安全自由文本的风险。报告中Jev 1.13在HarmBench上的攻击成功率为82.5%，表明类型约束本身不能保证安全。 `评测` · [PDF](https://arxiv.org/pdf/2612.47668v1)
+
 ## 2026-12-28
 
 - [A Second Look at System One: What Reranking Benchmarks Miss](https://arxiv.org/abs/2612.45640) — 审查Jev、Kev与Decider评测中的缺失相关性标注和提示词敏感性。缩小评分差距不能单独证明补标准确；任务措辞也会改变多跳证据排序。 `评测` · [PDF](https://arxiv.org/pdf/2612.45640v1)

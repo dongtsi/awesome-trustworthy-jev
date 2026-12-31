@@ -836,5 +836,29 @@
     "type": "dataset",
     "checked": "2026-12-30",
     "verification": "Author repository, analysis plan and study config inspected. Synthetic fixtures derived from API shapes: 520 development cases, 1,300 test cases, 35 actions across 10 apps; held-out test uses 25 actions, including three held-out apps. Repository code license does not replace upstream API-spec licenses."
+  },
+  "SAR saved-answer evaluation": {
+    "url": "https://github.com/OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification",
+    "type": "benchmark",
+    "checked": "2026-12-31",
+    "verification": "Author README and arXiv v1 verified. ARC-Challenge test: 1,069 questions after excluding 103 previously used project items; CommonsenseQA validation: 1,221. Three paired samples share each greedy response. Repository distributes answer-free outcomes and replay artifacts, not restricted raw answers."
+  },
+  "SingVL-S1 public evaluation suite": {
+    "url": "https://arxiv.org/abs/2612.47735",
+    "type": "paper",
+    "checked": "2026-12-31",
+    "verification": "Paper-level source for TandemBench, JudgeBench, LLMBar, POPE and MultiInpaintCOCO evaluation: 6,878 text requests; 23,502 total requests for multimodal models. Equal-weight benchmark aggregate. Model-card access failed; no independent execution."
+  },
+  "HarmBench": {
+    "url": "https://github.com/centerforaisafety/HarmBench",
+    "type": "benchmark",
+    "checked": "2026-12-31",
+    "verification": "Official repository README retrieved. ChoiceBreak uses 200 standard HarmBench cases and the 60-case StrongREJECT small subset; these are study evaluation subsets, not claims about complete benchmark sizes."
+  },
+  "StrongREJECT": {
+    "url": "https://github.com/dsbowen/strong_reject",
+    "type": "benchmark",
+    "checked": "2026-12-31",
+    "verification": "Official repository README retrieved. ChoiceBreak uses 200 standard HarmBench cases and the 60-case StrongREJECT small subset; these are study evaluation subsets, not claims about complete benchmark sizes."
   }
 }

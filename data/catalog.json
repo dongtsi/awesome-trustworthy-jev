@@ -23336,5 +23336,129 @@
       "https://doi.org/10.5281/zenodo.25691507",
       "https://doi.org/10.5281/zenodo.25738642"
     ]
+  },
+  {
+    "id": "2612.48651",
+    "title": "Selective Answer Replacement in Frozen Language Models",
+    "date": "2026-12-30",
+    "updated": "2026-12-30",
+    "version": "2612.48651v1",
+    "authors": [
+      "Jubba Smail",
+      "Massa Baali"
+    ],
+    "short": "Answer replacement: corrections and harms",
+    "kind": "Paper",
+    "url": "https://arxiv.org/abs/2612.48651",
+    "pdf": "https://arxiv.org/pdf/2612.48651v1",
+    "doi": "10.48550/arXiv.2612.48651",
+    "added": "2026-12-31",
+    "target": "mixed",
+    "categories": [
+      "trustworthiness/reliability",
+      "foundations/inference"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Studies Jev-based selection between a greedy answer and one independent sample. Accuracy gains coexist with harmful replacements; development-selected margins do not establish an advantage over choosing the higher-scored answer.",
+    "summary": "Studies Jev-based selection between a greedy answer and one independent sample. Accuracy gains coexist with harmful replacements; development-selected margins do not establish an advantage over choosing the higher-scored answer.",
+    "brief_zh": "研究Jev在贪心回答与一次独立采样之间的选择。准确率提升伴随正确答案被误替换；开发集选出的替换边际未证明优于直接选择高分答案。",
+    "summary_zh": "研究Jev在贪心回答与一次独立采样之间的选择。准确率提升伴随正确答案被误替换；开发集选出的替换边际未证明优于直接选择高分答案。",
+    "theme": "Reliability",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [
+      "SAR saved-answer evaluation",
+      "GSM8K"
+    ],
+    "evidence": "Original arXiv metadata and v1 PDF; selected methods, experimental setup, results and limitations.",
+    "review": "Reviewed 2026-12-31. Selected sections inspected; original model calls and complete raw artifacts not independently reproduced.",
+    "limitation": "Author-reported results under specified models, datasets and evaluation contracts.",
+    "code": "https://github.com/OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification"
+  },
+  {
+    "id": "2612.47735",
+    "title": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
+    "date": "2026-12-30",
+    "updated": "2026-12-30",
+    "version": "2612.47735v1",
+    "authors": [
+      "SingVL Team"
+    ],
+    "short": "Multimodal decisions and shared-prefix inference",
+    "kind": "Paper",
+    "url": "https://arxiv.org/abs/2612.47735",
+    "pdf": "https://arxiv.org/pdf/2612.47735v1",
+    "doi": "10.48550/arXiv.2612.47735",
+    "added": "2026-12-31",
+    "target": "open",
+    "categories": [
+      "foundations/architecture",
+      "foundations/inference"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Unifies Choice, Noul and Score in 4B/27B multimodal decision models. Block-bidirectional attention and isolated question branches combine shared-prefix inference with strong text and vision evaluation results.",
+    "summary": "Unifies Choice, Noul and Score in 4B/27B multimodal decision models. Block-bidirectional attention and isolated question branches combine shared-prefix inference with strong text and vision evaluation results.",
+    "brief_zh": "将Choice、Noul与Score统一到4B/27B多模态决策模型。块双向注意力与隔离的问题分支支持共享前缀推理，并报告文本和视觉评测结果。",
+    "summary_zh": "将Choice、Noul与Score统一到4B/27B多模态决策模型。块双向注意力与隔离的问题分支支持共享前缀推理，并报告文本和视觉评测结果。",
+    "theme": "Foundations",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [
+      "SingVL-S1 public evaluation suite"
+    ],
+    "evidence": "Original arXiv metadata and v1 PDF; selected methods, experimental setup, results and limitations.",
+    "review": "Reviewed 2026-12-31. Selected sections inspected; original model calls and complete raw artifacts not independently reproduced.",
+    "limitation": "Paper-level model research; model-card license and weight files could not be verified due to Hugging Face access failures. Latency is local API timing on one specified accelerator.",
+    "related_urls": [
+      "https://huggingface.co/inclusionAI/SingVL_S1_4B",
+      "https://huggingface.co/inclusionAI/SingVL_S1_27B"
+    ]
+  },
+  {
+    "id": "2612.47668",
+    "title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
+    "date": "2026-12-30",
+    "updated": "2026-12-30",
+    "version": "2612.47668v1",
+    "authors": [
+      "Woohyuk Choi",
+      "Myungbin Hwang",
+      "Byoungyoung Lee"
+    ],
+    "short": "Safety limits of typed decision APIs",
+    "kind": "Paper",
+    "url": "https://arxiv.org/abs/2612.47668",
+    "pdf": "https://arxiv.org/pdf/2612.47668v1",
+    "doi": "10.48550/arXiv.2612.47668",
+    "added": "2026-12-31",
+    "target": "mixed",
+    "categories": [
+      "trustworthiness/security",
+      "trustworthiness/safety"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Evaluates whether repeated typed decisions can produce unsafe free-form outputs across five vendors. Jev 1.13 reaches 82.5% HarmBench attack success in the reported test, showing that typed outputs alone do not ensure safety.",
+    "summary": "Evaluates whether repeated typed decisions can produce unsafe free-form outputs across five vendors. Jev 1.13 reaches 82.5% HarmBench attack success in the reported test, showing that typed outputs alone do not ensure safety.",
+    "brief_zh": "评测五家厂商的类型化决策接口在连续调用下产生不安全自由文本的风险。报告中Jev 1.13在HarmBench上的攻击成功率为82.5%，表明类型约束本身不能保证安全。",
+    "summary_zh": "评测五家厂商的类型化决策接口在连续调用下产生不安全自由文本的风险。报告中Jev 1.13在HarmBench上的攻击成功率为82.5%，表明类型约束本身不能保证安全。",
+    "theme": "Robustness",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [
+      "HarmBench",
+      "StrongREJECT"
+    ],
+    "evidence": "Original arXiv metadata and v1 PDF; selected methods, experimental setup, results and limitations.",
+    "review": "Reviewed 2026-12-31. Selected sections inspected; original model calls and complete raw artifacts not independently reproduced.",
+    "limitation": "Author-reported results under specified models, datasets and evaluation contracts."
   }
 ]

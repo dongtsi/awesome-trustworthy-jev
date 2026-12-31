@@ -2,6 +2,12 @@
 
 Grouped by first public publication date.
 
+## 2026-12-30
+
+- [Selective Answer Replacement in Frozen Language Models](https://arxiv.org/abs/2612.48651) — Studies Jev-based selection between a greedy answer and one independent sample. Accuracy gains coexist with harmful replacements; development-selected margins do not establish an advantage over choosing the higher-scored answer. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.48651v1) · [Code](https://github.com/OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification)
+- [SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference](https://arxiv.org/abs/2612.47735) — Unifies Choice, Noul and Score in 4B/27B multimodal decision models. Block-bidirectional attention and isolated question branches combine shared-prefix inference with strong text and vision evaluation results. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.47735v1)
+- [ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content](https://arxiv.org/abs/2612.47668) — Evaluates whether repeated typed decisions can produce unsafe free-form outputs across five vendors. Jev 1.13 reaches 82.5% HarmBench attack success in the reported test, showing that typed outputs alone do not ensure safety. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.47668v1)
+
 ## 2026-12-28
 
 - [A Second Look at System One: What Reranking Benchmarks Miss](https://arxiv.org/abs/2612.45640) — Audits missing relevance labels and prompt sensitivity in Jev, Kev and Decider evaluations. Closing a score gap alone does not validate label repair; task wording also changes multi-hop evidence ranking. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.45640v1)

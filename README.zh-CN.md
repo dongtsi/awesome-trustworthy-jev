@@ -10,7 +10,7 @@
 
 Jev 模型基础、自身可信性，以及网络与系统安全应用的论文、模型、项目和技术文档。
 
-共 `609` 条资源 · `300` 篇论文 · `259` 个项目 · `39` 份官方文档 · `11` 篇文章
+共 `612` 条资源 · `303` 篇论文 · `259` 个项目 · `39` 份官方文档 · `11` 篇文章
 
 **[打开在线资料库 →](https://dongtsi.github.io/awesome-trustworthy-jev/?lang=zh)** · [每日论文](daily/README.zh-CN.md) · [RSS](feed.xml) · [提交资料](CONTRIBUTING.md)
 
@@ -105,6 +105,7 @@ Jev 模型基础、自身可信性，以及网络与系统安全应用的论文�
 - [UltraBERT-JEV: Encoder models for System One Applications](https://arxiv.org/abs/2611.17867) — UltraBERT-JEV比较每选项一个掩码的编码器方案与同数据训练的LLM-as-Jev解码器。yes减no评分将外部准确率从57.8%提高到59.6%；A100单请求延迟29 ms对68 ms，但峰值显存更高。另用辅助头预测支持句。 `评测` · [PDF](https://arxiv.org/pdf/2611.17867v1)
 - [Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making](https://arxiv.org/abs/2612.41022) — 以选项分类和辅助推理文本损失训练单次前向决策学生，通过注意力瓶颈耦合两类监督。报告相比仅标签微调具有更高数据效率；服务速度和成本收益取决于具体对比配置。 `方法` · [PDF](https://arxiv.org/pdf/2612.41022v1)
 - [Shield-Jev 1.0: A Calibrated Enterprise Risk Decision Model](https://arxiv.org/abs/2612.21442) — 通过适配器进行校准的多任务决策适配，面向企业风险支持多选评分和弃答。在GRC-Decision-Index上报告准确率与ECE改善，并减少缺少正确选项或证据时的强制作答。 `方法 · 基准` · [PDF](https://arxiv.org/pdf/2612.21442v1)
+- [SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference](https://arxiv.org/abs/2612.47735) — 将Choice、Noul与Score统一到4B/27B多模态决策模型。块双向注意力与隔离的问题分支支持共享前缀推理，并报告文本和视觉评测结果。 `评测` · [PDF](https://arxiv.org/pdf/2612.47735v1)
 
 **项目与技术资料**
 
@@ -230,7 +231,7 @@ Jev 模型基础、自身可信性，以及网络与系统安全应用的论文�
 - [xxlya/evaljev](https://github.com/xxlya/evaljev) — Runtime-assurance library for Jev decision workflows. `工具`
 - [rlisml/jev-cascade](https://github.com/rlisml/jev-cascade) — 提供开放预填充决策模型的候选菜单干预、缓存排序分析和置信度级联；成本按前向计算单位建模。 `工具 · 评测`
 
-（另见：[JevSpawn](https://arxiv.org/abs/2610.00437) · [Decision Gates](https://arxiv.org/abs/2610.00346) · [Koa-action](https://arxiv.org/abs/2609.36115) · [NavJev](https://arxiv.org/abs/2609.34969) · [system-one-benchmark](https://github.com/yanng981/system-one-benchmark) · [Jev-Mobile](https://arxiv.org/abs/2609.30186) · [jev-langgraph-router](https://github.com/Sahil-coder-30/jev-langgraph-router) · [jev-router](https://github.com/Akashdb5/jev-router) · [Fractal Decision Map](https://arxiv.org/abs/2609.25498) · [jev-policy-engine](https://github.com/BhavinM/jev-policy-engine) · [jev-evaluation](https://github.com/willkelly/jev-evaluation) · [6G Orchestration](https://arxiv.org/abs/2609.23136) · [Edge Orchestration](https://arxiv.org/abs/2609.22753) · [jev-arc-agi-v1-experiment](https://github.com/simonmesmith/jev-arc-agi-v1-experiment) · [jev-as-a-judge](https://github.com/danielgshea/jev-as-a-judge) · [jev-eval](https://github.com/finnhll/jev-eval) · [jev-orderby-bench](https://github.com/yodablocks/jev-orderby-bench) · [sys1bench](https://github.com/rssr25/sys1bench) · [DddGgXuoLlL](https://www.threads.com/@ebrain.lab/post/DddGgXuoLlL) · [jev-transaction-guard](https://github.com/finrod21/jev-transaction-guard) · [jev-synthetic-survey](https://github.com/jjd-lab/jev-synthetic-survey) · [jev-korean-benchmark](https://github.com/mahlernim/jev-korean-benchmark) · [jev-calibration-audit](https://github.com/jujumilk3/jev-calibration-audit) · [jev-acento](https://github.com/marcosmartinez/jev-acento) · [pi-heed](https://github.com/nyarlathoteppppp/pi-heed) · [jev-skills](https://github.com/WanLanglin/jev-skills) · [Seven political-science replications](https://arxiv.org/abs/2610.06625) · [Semantic engines in control loops](https://arxiv.org/abs/2610.06425) · [Wireless typed decisions](https://arxiv.org/abs/2610.04345) · [S1-MAS](https://arxiv.org/abs/2610.08155) · [SanSi](https://arxiv.org/abs/2610.07730) · [JevBench by Benchmark Heaven](https://github.com/fstandhartinger/jevbench) · [Scan or Index?](https://arxiv.org/abs/2610.28957) · [RubriX](https://arxiv.org/abs/2610.34875) · [Iris](https://arxiv.org/abs/2610.33702) · [Learning to Formalize](https://arxiv.org/abs/2610.36595) · [GEO Citation Ranker](https://arxiv.org/abs/2610.38090) · [ReListen](https://arxiv.org/abs/2611.04480) · [Drex decision models](https://arxiv.org/abs/2611.07854) · [RELOAD looping](https://arxiv.org/abs/2611.07736) · [Controlled typed-decision readouts](https://arxiv.org/abs/2611.15592) · [JEV-VAD semantic endpointing](https://arxiv.org/abs/2611.15362) · [Encoder decision scoring recipes](https://arxiv.org/abs/2611.17867) · [Self Decision Distillation](https://arxiv.org/abs/2612.41022) · [Jevidence](https://arxiv.org/abs/2611.36493) · [System One Playground](https://github.com/jeffclimbsbikes/system-one-playground) · [Reranking labels and prompt sensitivity](https://arxiv.org/abs/2612.45640)）
+（另见：[JevSpawn](https://arxiv.org/abs/2610.00437) · [Decision Gates](https://arxiv.org/abs/2610.00346) · [Koa-action](https://arxiv.org/abs/2609.36115) · [NavJev](https://arxiv.org/abs/2609.34969) · [system-one-benchmark](https://github.com/yanng981/system-one-benchmark) · [Jev-Mobile](https://arxiv.org/abs/2609.30186) · [jev-langgraph-router](https://github.com/Sahil-coder-30/jev-langgraph-router) · [jev-router](https://github.com/Akashdb5/jev-router) · [Fractal Decision Map](https://arxiv.org/abs/2609.25498) · [jev-policy-engine](https://github.com/BhavinM/jev-policy-engine) · [jev-evaluation](https://github.com/willkelly/jev-evaluation) · [6G Orchestration](https://arxiv.org/abs/2609.23136) · [Edge Orchestration](https://arxiv.org/abs/2609.22753) · [jev-arc-agi-v1-experiment](https://github.com/simonmesmith/jev-arc-agi-v1-experiment) · [jev-as-a-judge](https://github.com/danielgshea/jev-as-a-judge) · [jev-eval](https://github.com/finnhll/jev-eval) · [jev-orderby-bench](https://github.com/yodablocks/jev-orderby-bench) · [sys1bench](https://github.com/rssr25/sys1bench) · [DddGgXuoLlL](https://www.threads.com/@ebrain.lab/post/DddGgXuoLlL) · [jev-transaction-guard](https://github.com/finrod21/jev-transaction-guard) · [jev-synthetic-survey](https://github.com/jjd-lab/jev-synthetic-survey) · [jev-korean-benchmark](https://github.com/mahlernim/jev-korean-benchmark) · [jev-calibration-audit](https://github.com/jujumilk3/jev-calibration-audit) · [jev-acento](https://github.com/marcosmartinez/jev-acento) · [pi-heed](https://github.com/nyarlathoteppppp/pi-heed) · [jev-skills](https://github.com/WanLanglin/jev-skills) · [Seven political-science replications](https://arxiv.org/abs/2610.06625) · [Semantic engines in control loops](https://arxiv.org/abs/2610.06425) · [Wireless typed decisions](https://arxiv.org/abs/2610.04345) · [S1-MAS](https://arxiv.org/abs/2610.08155) · [SanSi](https://arxiv.org/abs/2610.07730) · [JevBench by Benchmark Heaven](https://github.com/fstandhartinger/jevbench) · [Scan or Index?](https://arxiv.org/abs/2610.28957) · [RubriX](https://arxiv.org/abs/2610.34875) · [Iris](https://arxiv.org/abs/2610.33702) · [Learning to Formalize](https://arxiv.org/abs/2610.36595) · [GEO Citation Ranker](https://arxiv.org/abs/2610.38090) · [ReListen](https://arxiv.org/abs/2611.04480) · [Drex decision models](https://arxiv.org/abs/2611.07854) · [RELOAD looping](https://arxiv.org/abs/2611.07736) · [Controlled typed-decision readouts](https://arxiv.org/abs/2611.15592) · [JEV-VAD semantic endpointing](https://arxiv.org/abs/2611.15362) · [Encoder decision scoring recipes](https://arxiv.org/abs/2611.17867) · [Self Decision Distillation](https://arxiv.org/abs/2612.41022) · [Jevidence](https://arxiv.org/abs/2611.36493) · [System One Playground](https://github.com/jeffclimbsbikes/system-one-playground) · [Reranking labels and prompt sensitivity](https://arxiv.org/abs/2612.45640) · [Answer replacement: corrections and harms](https://arxiv.org/abs/2612.48651) · [Multimodal decisions and shared-prefix inference](https://arxiv.org/abs/2612.47735)）
 
 <a id="foundations-frameworks"></a>
 
@@ -310,6 +311,7 @@ Jev 模型基础、自身可信性，以及网络与系统安全应用的论文�
 - [Too Fast to Doubt? Skipping Reasoning Leaves Jev-like Models Vulnerable](https://arxiv.org/abs/2611.27679) — 在1,440组配对合成浏览器任务上审计四个决策模型。污染结论或证据解释显著增加校准误差；同基座的小规模配对实验显示短推理比原生决策更稳健，但耗时更高。 `评测` · [PDF](https://arxiv.org/pdf/2611.27679v1)
 - [Same Facts, Different Decision: Fact-Invariant Manipulation and Provenance-Based Defense in Typed Decision Models](https://arxiv.org/abs/2611.27016) — 测试不增加事实的外部说服性评论。通过移除外部评论后复核决策变化的来源门控，在所测基准中阻止攻击且接受可信更新；结论依赖事实约束核验与具体基准。 `评测` · [PDF](https://arxiv.org/pdf/2611.27016v1)
 - [VisualJevBench: A Benchmark and Black-Box Attacks for Visual Typed Decision Models](https://arxiv.org/abs/2611.25435) — 构建800张图像、3,200个问题，覆盖四类视觉操纵面。在Jev 1.14.0上报告单图攻击成功率最高69.6%，通用攻击在未见图像上平均迁移成功率33.15%。 `基准 · 评测` · [PDF](https://arxiv.org/pdf/2611.25435v1)
+- [ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content](https://arxiv.org/abs/2612.47668) — 评测五家厂商的类型化决策接口在连续调用下产生不安全自由文本的风险。报告中Jev 1.13在HarmBench上的攻击成功率为82.5%，表明类型约束本身不能保证安全。 `评测` · [PDF](https://arxiv.org/pdf/2612.47668v1)
 
 **项目与技术资料**
 
@@ -343,7 +345,7 @@ Jev 模型基础、自身可信性，以及网络与系统安全应用的论文�
 - [Jev-as-a-Reward: Validating Probabilistic Safety Judges for Reinforcement Learning](https://arxiv.org/abs/2611.20955) — 在强化学习前后验证概率安全裁判，区分高置信放行危害的占比与绝对量。11次Jev概率奖励实验中，漏放危害减少但更集中于置信门控盲区；二值化奖励及参照裁判变化可出现逃逸信号。 `评测 · 方法` · [PDF](https://arxiv.org/pdf/2611.20955v1)
 - [The Cost of Autonomy for AI Agents with Hidden Errors](https://arxiv.org/abs/2612.45280) — 推导错误不可见时Agent所需的随机审计与预算储备，借助Jev和Kev-9B回放分析分布变化后的安全自动化率与人工复核成本。 `评测` · [PDF](https://arxiv.org/pdf/2612.45280v1)
 
-（另见：[RLCDAlignBench](https://arxiv.org/abs/2609.29429) · [opencode-jev-guard](https://github.com/CogFlux/opencode-jev-guard) · [System One online moderation](https://arxiv.org/abs/2610.07953) · [LEASH robot safety gates](https://arxiv.org/abs/2611.14115) · [Jev moderation and guardrail cascades](https://arxiv.org/abs/2612.07408)）
+（另见：[RLCDAlignBench](https://arxiv.org/abs/2609.29429) · [opencode-jev-guard](https://github.com/CogFlux/opencode-jev-guard) · [System One online moderation](https://arxiv.org/abs/2610.07953) · [LEASH robot safety gates](https://arxiv.org/abs/2611.14115) · [Jev moderation and guardrail cascades](https://arxiv.org/abs/2612.07408) · [Safety limits of typed decision APIs](https://arxiv.org/abs/2612.47668)）
 
 <a id="trustworthiness-reliability"></a>
 
@@ -479,6 +481,7 @@ Jev 模型基础、自身可信性，以及网络与系统安全应用的论文�
 - [From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades](https://arxiv.org/abs/2612.06384) — 结合在线置信度校准、自适应Jev级联和选择性人工反馈。在三个裁判基准上报告错误率低于5%、覆盖率83.5%至94.2%；理论误差界具有条件性且为渐近结论。 `方法 · 评测` · [PDF](https://arxiv.org/pdf/2612.06384v1)
 - [A Second Look at System One: What Reranking Benchmarks Miss](https://arxiv.org/abs/2612.45640) — 审查Jev、Kev与Decider评测中的缺失相关性标注和提示词敏感性。缩小评分差距不能单独证明补标准确；任务措辞也会改变多跳证据排序。 `评测` · [PDF](https://arxiv.org/pdf/2612.45640v1)
 - [Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation](https://arxiv.org/abs/2612.46346) — 在合成的正确与错误回复上测试64种工具结果格式。可读数值提高Jev校验准确率，并使用留出动作和应用评估；收益仍依赖植入错误的分布。 `评测` · [PDF](https://arxiv.org/pdf/2612.46346v1) · [代码](https://github.com/kofoworola/jev-format-study)
+- [Selective Answer Replacement in Frozen Language Models](https://arxiv.org/abs/2612.48651) — 研究Jev在贪心回答与一次独立采样之间的选择。准确率提升伴随正确答案被误替换；开发集选出的替换边际未证明优于直接选择高分答案。 `评测` · [PDF](https://arxiv.org/pdf/2612.48651v1) · [代码](https://github.com/OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification)
 
 **项目与技术资料**
 
@@ -933,7 +936,7 @@ Jev 模型基础、自身可信性，以及网络与系统安全应用的论文�
 | [GEO citation benchmark](https://arxiv.org/abs/2610.38090) | 论文说明 | [GEO Citation Ranker](https://arxiv.org/abs/2610.38090) |
 | [GPQA Diamond](https://huggingface.co/datasets/Idavidrein/gpqa) | 基准 | [Selection Bias in System One](https://arxiv.org/abs/2610.35826) |
 | [GQA](https://cs.stanford.edu/people/dorarad/gqa/about.html) | 数据集 | [Visual Jev](https://arxiv.org/abs/2609.25845) |
-| [GSM8K](https://github.com/openai/grade-school-math) | 数据集 | [Deterministic LoRA reductions](https://arxiv.org/abs/2611.10334) |
+| [GSM8K](https://github.com/openai/grade-school-math) | 数据集 | [Deterministic LoRA reductions](https://arxiv.org/abs/2611.10334) · [Answer replacement: corrections and harms](https://arxiv.org/abs/2612.48651) |
 | [GlotCrawl-60](https://github.com/AAIRE-Agents-AI-and-Retrieval/s1models-lrl-crawling) | 数据集 | [Decision-model ranking and cost](https://arxiv.org/abs/2612.43458) |
 | [GraphDecide](https://github.com/VictorYXL/JevGraphBench) | 研究材料 | [GraphDecide](https://arxiv.org/abs/2610.06354) |
 | [GuardBench](https://github.com/ArminAzizi98/option-channel-attack) | 研究材料 | [Option-channel guardrail attack](https://arxiv.org/abs/2610.12292) |
@@ -941,6 +944,7 @@ Jev 模型基础、自身可信性，以及网络与系统安全应用的论文�
 | [HVAC reasoning-demand study suite](https://arxiv.org/abs/2610.09937) | 论文说明 | [HVAC reasoning and shift](https://arxiv.org/abs/2610.09937) |
 | [HakemBench v1.0](https://arxiv.org/abs/2610.06744) | 论文说明 | [ufakzeka-karar](https://arxiv.org/abs/2610.06744) |
 | [HaluEval](https://github.com/RUCAIBox/HaluEval) | 基准 | [CLM-as-a-Judge](https://arxiv.org/abs/2610.07177) |
+| [HarmBench](https://github.com/centerforaisafety/HarmBench) | 基准 | [Safety limits of typed decision APIs](https://arxiv.org/abs/2612.47668) |
 | [HarnessJevBench V0.5](https://github.com/agentscope-ai/HarnessJevBench) | 基准 | [HarnessJevBench](https://github.com/agentscope-ai/HarnessJevBench) |
 | [HellaSwag](https://rowanzellers.com/hellaswag/) | 数据集 | [Jev-37](https://arxiv.org/abs/2609.37647) |
 | [HelpSteer2](https://arxiv.org/abs/2611.15592) | 论文说明 | [Controlled typed-decision readouts](https://arxiv.org/abs/2611.15592) |
@@ -1004,6 +1008,7 @@ Jev 模型基础、自身可信性，以及网络与系统安全应用的论文�
 | [RuCoLA](https://github.com/RussianNLP/RuCoLA) | 数据集 | [Ru-Jev label wording](https://arxiv.org/abs/2611.08439) |
 | [S1-MAS evaluation suite](https://arxiv.org/abs/2610.08155) | 论文说明 | [S1-MAS](https://arxiv.org/abs/2610.08155) |
 | [SAG2 retrieval evaluation corpora](https://github.com/Zleap-AI/SAG-Benchmark) | 基准 | [SAG2](https://arxiv.org/abs/2610.22588) |
+| [SAR saved-answer evaluation](https://github.com/OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification) | 基准 | [Answer replacement: corrections and harms](https://arxiv.org/abs/2612.48651) |
 | [SILT coding-agent and destructive-command decisions](https://sentientindexlabs.com/publications/silt-rp-009) | 论文说明 | [SILT-RP-009](https://zenodo.org/records/23287930) · [SILT-RP-010](https://zenodo.org/records/23293732) |
 | [SNLI](https://arxiv.org/abs/2611.15592) | 论文说明 | [Controlled typed-decision readouts](https://arxiv.org/abs/2611.15592) |
 | [SNLI-VE](https://github.com/necla-ml/SNLI-VE) | 数据集 | [Visual Jev](https://arxiv.org/abs/2609.25845) |
@@ -1018,7 +1023,9 @@ Jev 模型基础、自身可信性，以及网络与系统安全应用的论文�
 | [Scientific semantic-choice cases](https://arxiv.org/abs/2609.24965) | 论文说明 | [Scientific Decisions](https://arxiv.org/abs/2609.24965) |
 | [SecJev-Corpus](https://github.com/UESTC1010/SecJev#secjev-corpus) | 数据集 | [SecJev](https://arxiv.org/abs/2610.03073) |
 | [Seven political-science replication suite](https://arxiv.org/abs/2610.06625) | 论文说明 | [Seven political-science replications](https://arxiv.org/abs/2610.06625) |
+| [SingVL-S1 public evaluation suite](https://arxiv.org/abs/2612.47735) | 论文说明 | [Multimodal decisions and shared-prefix inference](https://arxiv.org/abs/2612.47735) |
 | [SoK-JEV evidence corpus](https://github.com/OniReimu/SoK-JEV) | 研究材料 | [Semantic engines in control loops](https://arxiv.org/abs/2610.06425) |
+| [StrongREJECT](https://github.com/dsbowen/strong_reject) | 基准 | [Safety limits of typed decision APIs](https://arxiv.org/abs/2612.47668) |
 | [Structured Clinical Memory synthetic pilot v1.1](https://arxiv.org/abs/2611.04101) | 基准 | [Structured Clinical Memory for Jev](https://arxiv.org/abs/2611.04101) |
 | [SuperGPQA](https://huggingface.co/datasets/m-a-p/SuperGPQA) | 基准 | [Selection Bias in System One](https://arxiv.org/abs/2610.35826) |
 | [Sys1Cal-v1](https://arxiv.org/abs/2609.35342) | 论文说明 | [Sys1Cal-v1](https://arxiv.org/abs/2609.35342) |
