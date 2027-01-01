@@ -2,8 +2,16 @@
 
 按论文首次公开发表日期排列。
 
+## 2026-12-31
+
+- [Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility](https://arxiv.org/abs/2612.49577) — 评测风险监测与符合策略的响应控制，并将Jev作为分类基线。摘要报告安全遵从与科学任务效用的改善；具体基准与实验材料仍待详审。 `评测` · [PDF](https://arxiv.org/pdf/2612.49577v1)
+
 ## 2026-12-30
 
+- [Which Bridges to Follow? Better Candidate Selection Fixes the Weak Step in Judged Multi-Hop Retrieval](https://zenodo.org/records/25817387) — 研究多跳检索扩展候选中哪些段落能送达评审器。作者报告小型学习选择器和无训练排序融合配合本地4B评审器可找回缺失证据；已核对原始摘要与仓库说明，全文仍待审。 `评测` · [PDF](https://zenodo.org/api/records/25817387/files/which-bridges-to-follow.pdf/content) · [代码](https://github.com/AlexLerman/which-bridges)
+- [GainRank: Marginal-Gain Reranking for Deep-Research Agents](https://arxiv.org/abs/2612.49492) — 根据智能体已访问的证据重排候选。100题概念验证比较Jev与其他在线评审器；紧凑GainRank模型使用Qwen3.5-27B标签训练，并非蒸馏Jev输出。 `评测` · [PDF](https://arxiv.org/pdf/2612.49492v1)
+- [Token-Depth Aggregation: Reading Task Information from the Intermediate Layers of Frozen Language Models](https://arxiv.org/abs/2612.49469) — 以训练的聚合模块读取中间层词元表征。五类任务揭示Jev 1.14在计数、亲属关系和中性情感上的不足；对照条件是任务训练模型与零样本服务。 `评测` · [PDF](https://arxiv.org/pdf/2612.49469v1)
+- [Typed Streaming Decisions for Proactive Video Interaction](https://arxiv.org/abs/2612.49003) — 以类型化决策和共享视频缓存，将流式视频识别与响应规则分开。在规划器、负载和GPU预算匹配时，StreamD-Harness相对轮询提高InteractionBench 5.91分。 `评测` · [PDF](https://arxiv.org/pdf/2612.49003v1)
 - [Selective Answer Replacement in Frozen Language Models](https://arxiv.org/abs/2612.48651) — 研究Jev在贪心回答与一次独立采样之间的选择。准确率提升伴随正确答案被误替换；开发集选出的替换边际未证明优于直接选择高分答案。 `评测` · [PDF](https://arxiv.org/pdf/2612.48651v1) · [代码](https://github.com/OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification)
 - [SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference](https://arxiv.org/abs/2612.47735) — 将Choice、Noul与Score统一到4B/27B多模态决策模型。块双向注意力与隔离的问题分支支持共享前缀推理，并报告文本和视觉评测结果。 `评测` · [PDF](https://arxiv.org/pdf/2612.47735v1)
 - [ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content](https://arxiv.org/abs/2612.47668) — 评测五家厂商的类型化决策接口在连续调用下产生不安全自由文本的风险。报告中Jev 1.13在HarmBench上的攻击成功率为82.5%，表明类型约束本身不能保证安全。 `评测` · [PDF](https://arxiv.org/pdf/2612.47668v1)
@@ -12,6 +20,7 @@
 
 - [A Second Look at System One: What Reranking Benchmarks Miss](https://arxiv.org/abs/2612.45640) — 审查Jev、Kev与Decider评测中的缺失相关性标注和提示词敏感性。缩小评分差距不能单独证明补标准确；任务措辞也会改变多跳证据排序。 `评测` · [PDF](https://arxiv.org/pdf/2612.45640v1)
 - [The Cost of Autonomy for AI Agents with Hidden Errors](https://arxiv.org/abs/2612.45280) — 推导错误不可见时Agent所需的随机审计与预算储备，借助Jev和Kev-9B回放分析分布变化后的安全自动化率与人工复核成本。 `评测` · [PDF](https://arxiv.org/pdf/2612.45280v1)
+- [MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation](https://arxiv.org/abs/2612.44859) — 在专门训练的视觉决策模型中，利用候选分歧选择掩膜并估计质量分布。四个数据集上联合质量与合格概率判断，在匹配覆盖率下减少已接受掩膜的错误。 `评测` · [PDF](https://arxiv.org/pdf/2612.44859v1)
 
 ## 2026-12-27
 

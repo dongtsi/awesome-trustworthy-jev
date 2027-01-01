@@ -860,5 +860,41 @@
     "type": "benchmark",
     "checked": "2026-12-31",
     "verification": "Official repository README retrieved. ChoiceBreak uses 200 standard HarmBench cases and the 60-case StrongREJECT small subset; these are study evaluation subsets, not claims about complete benchmark sizes."
+  },
+  "ToDA composition and aggregation tasks": {
+    "url": "https://arxiv.org/abs/2612.49469",
+    "type": "paper",
+    "checked": "2027-01-01",
+    "verification": "Five Jev tasks from Yelp review constructions, MAMS and CLUTRR; paper Appendix B documents splits, Appendix L documents 66,845 zero-shot calls. Source datasets are transformed; no independent raw-data download."
+  },
+  "GainRank InfoSeek evaluation": {
+    "url": "https://arxiv.org/abs/2612.49492",
+    "type": "paper",
+    "checked": "2027-01-01",
+    "verification": "100-question online-judge proof of concept is a subset of the 300-question InfoSeek-Eval. Training uses InfoSeek training questions; paper-level provenance for this constructed subset."
+  },
+  "MedJev-U fixed-candidate evaluation": {
+    "url": "https://arxiv.org/abs/2612.44859",
+    "type": "paper",
+    "checked": "2027-01-01",
+    "verification": "Synapse, BUSI, Kvasir-SEG and OIMHS with three shared annotation-derived MedSAM masks per item. Original HTML records patient/image splits; paper-level source for the study-specific construction."
+  },
+  "StreamD-340K": {
+    "url": "https://arxiv.org/abs/2612.49003",
+    "type": "paper",
+    "checked": "2027-01-01",
+    "verification": "338,265 training decisions from video, text and image sources. Official training splits are separate from StreamD-Bench video IDs. Release is announced; download files not verified."
+  },
+  "StreamD-Bench": {
+    "url": "https://arxiv.org/abs/2612.49003",
+    "type": "paper",
+    "checked": "2027-01-01",
+    "verification": "4,939 test streams and 11 atomic streaming decision tasks. Original paper is the verified source; independent dataset release not verified."
+  },
+  "StreamD-Harness interaction evaluation": {
+    "url": "https://arxiv.org/abs/2612.49003",
+    "type": "paper",
+    "checked": "2027-01-01",
+    "verification": "Paper-level provenance for InteractionBench, IPIBench and matched-planner polling controls. Matched-load comparison uses 12 streams on eight H200 GPUs."
   }
 }

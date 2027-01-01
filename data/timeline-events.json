@@ -1328,5 +1328,12 @@
     "date": "2026-09-27",
     "basis": "repository-created",
     "source": "https://github.com/jeffclimbsbikes/system-one-playground"
+  },
+  {
+    "id": "jev-engineering-kit",
+    "kind": "Project",
+    "date": "2026-12-31",
+    "basis": "repository-created",
+    "source": "https://github.com/alphaonedev/jev-engineering-kit"
   }
 ]

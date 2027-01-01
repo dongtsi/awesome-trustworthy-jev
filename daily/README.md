@@ -2,8 +2,16 @@
 
 Grouped by first public publication date.
 
+## 2026-12-31
+
+- [Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility](https://arxiv.org/abs/2612.49577) — Evaluates risk monitoring and policy-compliant response steering, including Jev as a classifier baseline. The abstract reports improved safety compliance while retaining scientific utility; detailed benchmark and artifact review remains pending. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.49577v1)
+
 ## 2026-12-30
 
+- [Which Bridges to Follow? Better Candidate Selection Fixes the Weak Step in Judged Multi-Hop Retrieval](https://zenodo.org/records/25817387) — Studies which expanded passages reach a multi-hop retrieval judge. The author reports that a small learned selector and untrained rank fusion recover missing evidence with a local 4B judge; original abstract and repository claims await full-text audit. `Evaluation` · [PDF](https://zenodo.org/api/records/25817387/files/which-bridges-to-follow.pdf/content) · [Code](https://github.com/AlexLerman/which-bridges)
+- [GainRank: Marginal-Gain Reranking for Deep-Research Agents](https://arxiv.org/abs/2612.49492) — Conditions reranking on evidence already visited by an agent. A 100-question proof of concept compares Jev with other online judges; the compact GainRank model is trained from Qwen3.5-27B labels, not Jev outputs. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.49492v1)
+- [Token-Depth Aggregation: Reading Task Information from the Intermediate Layers of Frozen Language Models](https://arxiv.org/abs/2612.49469) — Reads intermediate token representations with a trained aggregation module. Five-task comparisons expose Jev 1.14 weaknesses in counting, kinship and neutral sentiment, while contrasting task-trained models with a zero-shot service. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.49469v1)
+- [Typed Streaming Decisions for Proactive Video Interaction](https://arxiv.org/abs/2612.49003) — Separates streaming video recognition from response rules using typed decisions and a shared video cache. At matched planner, workload and GPU budget, StreamD-Harness improves InteractionBench by 5.91 points over polling. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.49003v1)
 - [Selective Answer Replacement in Frozen Language Models](https://arxiv.org/abs/2612.48651) — Studies Jev-based selection between a greedy answer and one independent sample. Accuracy gains coexist with harmful replacements; development-selected margins do not establish an advantage over choosing the higher-scored answer. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.48651v1) · [Code](https://github.com/OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification)
 - [SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference](https://arxiv.org/abs/2612.47735) — Unifies Choice, Noul and Score in 4B/27B multimodal decision models. Block-bidirectional attention and isolated question branches combine shared-prefix inference with strong text and vision evaluation results. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.47735v1)
 - [ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content](https://arxiv.org/abs/2612.47668) — Evaluates whether repeated typed decisions can produce unsafe free-form outputs across five vendors. Jev 1.13 reaches 82.5% HarmBench attack success in the reported test, showing that typed outputs alone do not ensure safety. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.47668v1)
@@ -12,6 +20,7 @@ Grouped by first public publication date.
 
 - [A Second Look at System One: What Reranking Benchmarks Miss](https://arxiv.org/abs/2612.45640) — Audits missing relevance labels and prompt sensitivity in Jev, Kev and Decider evaluations. Closing a score gap alone does not validate label repair; task wording also changes multi-hop evidence ranking. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.45640v1)
 - [The Cost of Autonomy for AI Agents with Hidden Errors](https://arxiv.org/abs/2612.45280) — Derives audit and reserve requirements for agents with hidden errors. Jev and Kev-9B replays show how review effort and loss budgets govern safe automation after distribution changes. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.45280v1)
+- [MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation](https://arxiv.org/abs/2612.44859) — Uses candidate disagreement for mask selection and quality distributions in a custom visual decision model. Joint quality and qualification judgments reduce accepted-mask error at matched coverage on four datasets. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.44859v1)
 
 ## 2026-12-27
 

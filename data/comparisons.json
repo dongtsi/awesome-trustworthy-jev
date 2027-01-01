@@ -2364,5 +2364,90 @@
     },
     "source_section": "Sections 7–8, Figure 7; evaluation and disclosure reviewed, no attack execution.",
     "source": "https://arxiv.org/html/2612.47668v1"
+  },
+  {
+    "id": "2612.49469",
+    "category": "trustworthiness/reliability",
+    "datasets": [
+      "ToDA composition and aggregation tasks"
+    ],
+    "data_role": {
+      "en": "Five task families, 66,845 zero-shot Jev calls; constructed-task training and test source banks are disjoint.",
+      "zh": "五类任务、66,845次零样本Jev调用；构造任务的训练与测试原始样本库分离。"
+    },
+    "design": {
+      "en": "Jev 1.14 (typesafe/jev-1.14-20261014) versus task-trained ToDA on frozen Mistral-7B. Natural-text constructions average eight data seeds.",
+      "zh": "Jev 1.14（typesafe/jev-1.14-20261014）对照冻结Mistral-7B上的任务训练ToDA；自然文本构造按八个数据种子平均。"
+    },
+    "reading": {
+      "en": "Aspect sentiment: 56.0% versus 79.9%; target-specific reviews are similar. Supervision differs, so this is not a matched deployment ranking.",
+      "zh": "方面情感准确率56.0%对79.9%，指定商家评论判断接近。监督条件不同，不能当作匹配部署排名。"
+    },
+    "source_section": "Appendices B–C and L, Tables 48–49; selected PDF sections, no complete appendix/raw-call audit.",
+    "source": "https://arxiv.org/html/2612.49469v1"
+  },
+  {
+    "id": "2612.49492",
+    "category": "trustworthiness/reliability",
+    "datasets": [
+      "GainRank InfoSeek evaluation"
+    ],
+    "data_role": {
+      "en": "100 sampled InfoSeek-Eval questions; BM25 top 100 reranked to ten for Tongyi-DeepResearch-30B.",
+      "zh": "100个抽样InfoSeek-Eval问题；BM25前100篇重排为10篇，交给Tongyi-DeepResearch-30B。"
+    },
+    "design": {
+      "en": "Jev and two open judges estimate relevance and coverage. Correctness uses normalized answer containment with manual review of uncertain cases.",
+      "zh": "Jev与两个开放评审器估计相关性与已覆盖程度；正确性按规范化答案包含关系判定，不确定案例人工检查。"
+    },
+    "reading": {
+      "en": "Jev answers 78/100 versus 74/100 without reranking; mean steps 16.9 versus 17.9. Qwen3.5-27B also answers 78 with 14.6 steps. This small study does not establish a statistically significant Jev advantage.",
+      "zh": "Jev答对78/100，无重排74/100；平均步数16.9对17.9。Qwen3.5-27B同为78题、14.6步。该小样本未建立Jev显著优势。"
+    },
+    "source_section": "Section 3.3 and Table 1; proof-of-concept protocol is separate from the main GainRank benchmark.",
+    "source": "https://arxiv.org/html/2612.49492v1"
+  },
+  {
+    "id": "2612.44859",
+    "category": "trustworthiness/reliability",
+    "datasets": [
+      "MedJev-U fixed-candidate evaluation"
+    ],
+    "data_role": {
+      "en": "Four datasets; CT/OCT use patient splits, ultrasound/endoscopy use image splits. Three common annotation-derived box prompts.",
+      "zh": "四个数据集：CT/OCT按患者划分，超声/内镜按图像划分；每样本三个共有的标注派生框提示。"
+    },
+    "design": {
+      "en": "Dataset-specific visual heads over frozen MedSAM. Choice selects a mask; Score plus qualification probability accepts it. Score-only coverage is matched on test items.",
+      "zh": "冻结MedSAM后按数据集训练视觉判断头；Choice选掩膜，Score与合格概率联合接受；仅Score基线在测试样本上匹配覆盖率。"
+    },
+    "reading": {
+      "en": "Accepted-mask error falls by 0.57–2.55 points at matched coverage for Dice <0.85. This estimates selective risk in fixed candidate pools, not prospective clinical safety.",
+      "zh": "以Dice低于0.85定义错误，匹配覆盖率下已接受掩膜错误降低0.57–2.55个百分点；结论针对固定候选池的选择风险。"
+    },
+    "source_section": "HTML Sections III–IV, Tables IV–V; PDF retrieval incomplete; no clinical or independent replication claim.",
+    "source": "https://arxiv.org/html/2612.44859v1"
+  },
+  {
+    "id": "2612.49003",
+    "category": "foundations/inference",
+    "datasets": [
+      "StreamD-Bench",
+      "StreamD-Harness interaction evaluation"
+    ],
+    "data_role": {
+      "en": "4,939 streams for atomic decisions; matched InteractionBench workload has 12 streams on eight H200 GPUs.",
+      "zh": "原子决策包含4,939个流；InteractionBench匹配负载为八块H200上的12个流。"
+    },
+    "design": {
+      "en": "Same 27B planner, workload and GPU budget compare decision-rule execution with polling. Paired intervals resample videos 10,000 times.",
+      "zh": "相同27B规划器、负载与GPU预算下，比较决策规则执行与轮询；按视频进行10,000次配对重采样。"
+    },
+    "reading": {
+      "en": "Matched score 57.87 versus 51.96, +5.91 points; main heavier-load configuration scores 56.79. Video-only input and 1 fps limit sound-dependent or very brief events.",
+      "zh": "匹配条件57.87对51.96，提升5.91分；主要高负载配置为56.79。仅视频输入和每秒一帧限制依赖声音或极短事件的请求。"
+    },
+    "source_section": "Sections 4–6; Appendices A, D.2, E.1 and F.2, selected HTML audit; released artifacts not verified.",
+    "source": "https://arxiv.org/html/2612.49003v1"
   }
 ]

@@ -6,6 +6,41 @@
     <description>Jev research papers, ordered by first public publication date.</description>
     <language>en</language>
     <item>
+      <title>Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility</title>
+      <link>https://arxiv.org/abs/2612.49577</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49577#publication</guid>
+      <description>Evaluates risk monitoring and policy-compliant response steering, including Jev as a classifier baseline. The abstract reports improved safety compliance while retaining scientific utility; detailed benchmark and artifact review remains pending.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Which Bridges to Follow? Better Candidate Selection Fixes the Weak Step in Judged Multi-Hop Retrieval</title>
+      <link>https://zenodo.org/records/25817387</link>
+      <guid isPermaLink="false">https://zenodo.org/records/25817387#publication</guid>
+      <description>Studies which expanded passages reach a multi-hop retrieval judge. The author reports that a small learned selector and untrained rank fusion recover missing evidence with a local 4B judge; original abstract and repository claims await full-text audit.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>GainRank: Marginal-Gain Reranking for Deep-Research Agents</title>
+      <link>https://arxiv.org/abs/2612.49492</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49492#publication</guid>
+      <description>Conditions reranking on evidence already visited by an agent. A 100-question proof of concept compares Jev with other online judges; the compact GainRank model is trained from Qwen3.5-27B labels, not Jev outputs.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Token-Depth Aggregation: Reading Task Information from the Intermediate Layers of Frozen Language Models</title>
+      <link>https://arxiv.org/abs/2612.49469</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49469#publication</guid>
+      <description>Reads intermediate token representations with a trained aggregation module. Five-task comparisons expose Jev 1.14 weaknesses in counting, kinship and neutral sentiment, while contrasting task-trained models with a zero-shot service.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Typed Streaming Decisions for Proactive Video Interaction</title>
+      <link>https://arxiv.org/abs/2612.49003</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49003#publication</guid>
+      <description>Separates streaming video recognition from response rules using typed decisions and a shared video cache. At matched planner, workload and GPU budget, StreamD-Harness improves InteractionBench by 5.91 points over polling.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Selective Answer Replacement in Frozen Language Models</title>
       <link>https://arxiv.org/abs/2612.48651</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.48651#publication</guid>
@@ -38,6 +73,13 @@
       <link>https://arxiv.org/abs/2612.45280</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.45280#publication</guid>
       <description>Derives audit and reserve requirements for agents with hidden errors. Jev and Kev-9B replays show how review effort and loss budgets govern safe automation after distribution changes.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation</title>
+      <link>https://arxiv.org/abs/2612.44859</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.44859#publication</guid>
+      <description>Uses candidate disagreement for mask selection and quality distributions in a custom visual decision model. Joint quality and qualification judgments reduce accepted-mask error at matched coverage on four datasets.</description>
       <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1361,48 +1403,6 @@
       <link>https://arxiv.org/abs/2610.11901</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2610.11901#publication</guid>
       <description>Jev matches GPT-5.6 on English VAST stance labels but trails stronger models on Chinese conversational stance, especially favor-versus-against distinctions.</description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Can Jev be Your Q or Policy in Reinforcement Learning?</title>
-      <link>https://arxiv.org/abs/2610.11692</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.11692#publication</guid>
-      <description>Uses frozen Jev as a policy reference, exploration judge and replay rater; gains depend on the learning role and supplied information.</description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Adversarial Cues in Decision Models Used as Judges: The Role of Request Presentation</title>
-      <link>https://arxiv.org/abs/2610.11436</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.11436#publication</guid>
-      <description>A colon edit increases false acceptance of explicitly wrong final answers under sorted request keys, while insertion-order requests reject both variants.</description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>TypedBench: A Benchmark for Calibration, Framing Sensitivity, and Cost in System One Decision Models</title>
-      <link>https://arxiv.org/abs/2610.11392</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.11392#publication</guid>
-      <description>Uses policy-driven generators to test calibration, framing, abstention and cost; good error ranking does not ensure calibrated or evidence-sensitive confidence.</description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>FastJEV: Understanding Redundancy for Compact JEV Inference</title>
-      <link>https://arxiv.org/abs/2610.11379</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.11379#publication</guid>
-      <description>Combines context-state reuse, candidate-prefix sharing and layer pruning for OmniJev; compact execution does not consistently reduce measured latency.</description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>MetaEncoder: Exploring the Limit of Bi-Encoders for Multimodal System One Decision Making with Natural Language Interface</title>
-      <link>https://arxiv.org/abs/2610.11316</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.11316#publication</guid>
-      <description>Trains a multimodal bi-encoder with request-to-candidate contrastive learning; including options in requests improves closed-set decisions while retaining cached candidate embeddings.</description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Can a System-One LLM Perform Knowledge Tracing When Few or No Learners Are Logged?</title>
-      <link>https://arxiv.org/abs/2610.11135</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.11135#publication</guid>
-      <description>Tests cold-start knowledge tracing with reader swaps and matched typed inputs; Jev benefits mainly from its model prior, while supervised methods catch up with more learners.</description>
       <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>

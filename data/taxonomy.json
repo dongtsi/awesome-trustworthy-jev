@@ -291,6 +291,13 @@
         "en": "Jev + other models",
         "zh": "Jev 与其他模型"
       }
+    },
+    {
+      "id": "research",
+      "label": {
+        "en": "Other research decision models",
+        "zh": "其他研究型决策模型"
+      }
     }
   ]
 }

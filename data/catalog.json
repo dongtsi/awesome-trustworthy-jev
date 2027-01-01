@@ -23460,5 +23460,304 @@
     "evidence": "Original arXiv metadata and v1 PDF; selected methods, experimental setup, results and limitations.",
     "review": "Reviewed 2026-12-31. Selected sections inspected; original model calls and complete raw artifacts not independently reproduced.",
     "limitation": "Author-reported results under specified models, datasets and evaluation contracts."
+  },
+  {
+    "title": "Token-Depth Aggregation: Reading Task Information from the Intermediate Layers of Frozen Language Models",
+    "date": "2026-12-30",
+    "updated": "2026-12-30",
+    "authors": [
+      "Yosef Yehoshua",
+      "Moshe Eliasof"
+    ],
+    "id": "2612.49469",
+    "short": "Token-depth aggregation and Jev task evaluation",
+    "kind": "Paper",
+    "url": "https://arxiv.org/abs/2612.49469",
+    "pdf": "https://arxiv.org/pdf/2612.49469v1",
+    "version": "2612.49469v1",
+    "doi": "10.48550/arXiv.2612.49469",
+    "added": "2027-01-01",
+    "target": "mixed",
+    "categories": [
+      "foundations/architecture",
+      "trustworthiness/reliability"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Reads intermediate token representations with a trained aggregation module. Five-task comparisons expose Jev 1.14 weaknesses in counting, kinship and neutral sentiment, while contrasting task-trained models with a zero-shot service.",
+    "summary": "Reads intermediate token representations with a trained aggregation module. Five-task comparisons expose Jev 1.14 weaknesses in counting, kinship and neutral sentiment, while contrasting task-trained models with a zero-shot service.",
+    "brief_zh": "以训练的聚合模块读取中间层词元表征。五类任务揭示Jev 1.14在计数、亲属关系和中性情感上的不足；对照条件是任务训练模型与零样本服务。",
+    "summary_zh": "以训练的聚合模块读取中间层词元表征。五类任务揭示Jev 1.14在计数、亲属关系和中性情感上的不足；对照条件是任务训练模型与零样本服务。",
+    "theme": "Reliability",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [
+      "ToDA composition and aggregation tasks"
+    ],
+    "evidence": "Selected methods, evaluation and limitations in the original full text.",
+    "review": "Reviewed 2027-01-01; no independent model calls or artifact execution.",
+    "limitation": "Author-reported results under the specified evaluation conditions."
+  },
+  {
+    "title": "GainRank: Marginal-Gain Reranking for Deep-Research Agents",
+    "date": "2026-12-30",
+    "updated": "2026-12-30",
+    "authors": [
+      "Haodong Chen",
+      "Shuai Wang",
+      "Shengyao Zhuang",
+      "Guido Zuccon",
+      "Teerapong Leelanupab"
+    ],
+    "id": "2612.49492",
+    "short": "Marginal-gain reranking for research agents",
+    "kind": "Paper",
+    "url": "https://arxiv.org/abs/2612.49492",
+    "pdf": "https://arxiv.org/pdf/2612.49492v1",
+    "version": "2612.49492v1",
+    "doi": "10.48550/arXiv.2612.49492",
+    "added": "2027-01-01",
+    "target": "mixed",
+    "categories": [
+      "trustworthiness/reliability",
+      "foundations/inference"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Conditions reranking on evidence already visited by an agent. A 100-question proof of concept compares Jev with other online judges; the compact GainRank model is trained from Qwen3.5-27B labels, not Jev outputs.",
+    "summary": "Conditions reranking on evidence already visited by an agent. A 100-question proof of concept compares Jev with other online judges; the compact GainRank model is trained from Qwen3.5-27B labels, not Jev outputs.",
+    "brief_zh": "根据智能体已访问的证据重排候选。100题概念验证比较Jev与其他在线评审器；紧凑GainRank模型使用Qwen3.5-27B标签训练，并非蒸馏Jev输出。",
+    "summary_zh": "根据智能体已访问的证据重排候选。100题概念验证比较Jev与其他在线评审器；紧凑GainRank模型使用Qwen3.5-27B标签训练，并非蒸馏Jev输出。",
+    "theme": "Reliability",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [
+      "GainRank InfoSeek evaluation"
+    ],
+    "evidence": "Selected methods, evaluation and limitations in the original full text.",
+    "review": "Reviewed 2027-01-01; no independent model calls or artifact execution.",
+    "limitation": "Author-reported results under the specified evaluation conditions."
+  },
+  {
+    "title": "MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation",
+    "date": "2026-12-28",
+    "updated": "2026-12-28",
+    "authors": [
+      "Zhiqin Zhu",
+      "Kaixiang Li",
+      "Guanqiu Qi",
+      "Yu Liu",
+      "Ling Huang",
+      "Ke Zou"
+    ],
+    "id": "2612.44859",
+    "short": "Uncertainty-aware typed visual judgments",
+    "kind": "Paper",
+    "url": "https://arxiv.org/abs/2612.44859",
+    "pdf": "https://arxiv.org/pdf/2612.44859v1",
+    "version": "2612.44859v1",
+    "doi": "10.48550/arXiv.2612.44859",
+    "added": "2027-01-01",
+    "target": "research",
+    "categories": [
+      "trustworthiness/reliability",
+      "foundations/architecture"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Uses candidate disagreement for mask selection and quality distributions in a custom visual decision model. Joint quality and qualification judgments reduce accepted-mask error at matched coverage on four datasets.",
+    "summary": "Uses candidate disagreement for mask selection and quality distributions in a custom visual decision model. Joint quality and qualification judgments reduce accepted-mask error at matched coverage on four datasets.",
+    "brief_zh": "在专门训练的视觉决策模型中，利用候选分歧选择掩膜并估计质量分布。四个数据集上联合质量与合格概率判断，在匹配覆盖率下减少已接受掩膜的错误。",
+    "summary_zh": "在专门训练的视觉决策模型中，利用候选分歧选择掩膜并估计质量分布。四个数据集上联合质量与合格概率判断，在匹配覆盖率下减少已接受掩膜的错误。",
+    "theme": "Reliability",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [
+      "MedJev-U fixed-candidate evaluation"
+    ],
+    "evidence": "Original arXiv metadata and HTML Sections III–IV, especially experimental protocol and Tables IV–V; PDF acquisition failed.",
+    "review": "Reviewed 2027-01-01; no independent model calls or artifact execution.",
+    "limitation": "Custom visual judgment modules over frozen MedSAM, not the hosted TypeSafe Jev API. Three annotation-derived prompts, dataset-specific training and test-matched coverage; clinical deployment and weights are not independently verified."
+  },
+  {
+    "title": "Typed Streaming Decisions for Proactive Video Interaction",
+    "date": "2026-12-30",
+    "updated": "2026-12-30",
+    "authors": [
+      "Yifei Li",
+      "Pengyiang Liu",
+      "Dingyu Yao",
+      "Yuhan Zhu",
+      "Xiangyu Zeng",
+      "Qingyi Si",
+      "Chenxu Yang",
+      "Junhao Zhou",
+      "Jun Zhang",
+      "Tianyu Zhang",
+      "Zhuoxuan Li",
+      "Yiyi Wang",
+      "Qi Fu",
+      "He Tianyang",
+      "Canyu Li",
+      "Nan Duan",
+      "Jiaqi Wang"
+    ],
+    "id": "2612.49003",
+    "short": "Shared-cache streaming decision models",
+    "kind": "Paper",
+    "url": "https://arxiv.org/abs/2612.49003",
+    "pdf": "https://arxiv.org/pdf/2612.49003v1",
+    "version": "2612.49003v1",
+    "doi": "10.48550/arXiv.2612.49003",
+    "added": "2027-01-01",
+    "target": "research",
+    "categories": [
+      "foundations/architecture",
+      "foundations/inference"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Separates streaming video recognition from response rules using typed decisions and a shared video cache. At matched planner, workload and GPU budget, StreamD-Harness improves InteractionBench by 5.91 points over polling.",
+    "summary": "Separates streaming video recognition from response rules using typed decisions and a shared video cache. At matched planner, workload and GPU budget, StreamD-Harness improves InteractionBench by 5.91 points over polling.",
+    "brief_zh": "以类型化决策和共享视频缓存，将流式视频识别与响应规则分开。在规划器、负载和GPU预算匹配时，StreamD-Harness相对轮询提高InteractionBench 5.91分。",
+    "summary_zh": "以类型化决策和共享视频缓存，将流式视频识别与响应规则分开。在规划器、负载和GPU预算匹配时，StreamD-Harness相对轮询提高InteractionBench 5.91分。",
+    "theme": "Foundations",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [
+      "StreamD-340K",
+      "StreamD-Bench",
+      "StreamD-Harness interaction evaluation"
+    ],
+    "evidence": "Original metadata and HTML Sections 4–6, selected Appendices A, D–F. Model, data and code release announced; actual weight files not verified.",
+    "review": "Reviewed 2027-01-01; no independent model calls or artifact execution.",
+    "limitation": "Author-reported results under the specified evaluation conditions."
+  },
+  {
+    "title": "Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility",
+    "date": "2026-12-31",
+    "updated": "2026-12-31",
+    "authors": [
+      "Shaona Ghosh",
+      "Jatin Nainani",
+      "Neehar Kondapaneni",
+      "Michael Pearce",
+      "Siddharth Boppana",
+      "Archa Jain",
+      "Kunal Rambhia",
+      "Barnaby Simkin",
+      "Iain Cunningham"
+    ],
+    "id": "2612.49577",
+    "short": "Risk monitoring and safe response steering",
+    "kind": "Paper",
+    "url": "https://arxiv.org/abs/2612.49577",
+    "pdf": "https://arxiv.org/pdf/2612.49577v1",
+    "version": "2612.49577v1",
+    "doi": "10.48550/arXiv.2612.49577",
+    "added": "2027-01-01",
+    "target": "mixed",
+    "categories": [
+      "trustworthiness/safety",
+      "trustworthiness/reliability"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Evaluates risk monitoring and policy-compliant response steering, including Jev as a classifier baseline. The abstract reports improved safety compliance while retaining scientific utility; detailed benchmark and artifact review remains pending.",
+    "summary": "Evaluates risk monitoring and policy-compliant response steering, including Jev as a classifier baseline. The abstract reports improved safety compliance while retaining scientific utility; detailed benchmark and artifact review remains pending.",
+    "brief_zh": "评测风险监测与符合策略的响应控制，并将Jev作为分类基线。摘要报告安全遵从与科学任务效用的改善；具体基准与实验材料仍待详审。",
+    "summary_zh": "评测风险监测与符合策略的响应控制，并将Jev作为分类基线。摘要报告安全遵从与科学任务效用的改善；具体基准与实验材料仍待详审。",
+    "theme": "Robustness",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [],
+    "evidence": "Original arXiv metadata and abstract only; high-level defensive safety findings. No detailed full-text evaluation audit.",
+    "review": "Reviewed 2027-01-01; no independent model calls or artifact execution.",
+    "limitation": "Author-reported results under the specified evaluation conditions."
+  },
+  {
+    "id": "zenodo-25817387",
+    "title": "Which Bridges to Follow? Better Candidate Selection Fixes the Weak Step in Judged Multi-Hop Retrieval",
+    "short": "Candidate selection in judged multi-hop retrieval",
+    "kind": "Paper",
+    "url": "https://zenodo.org/records/25817387",
+    "pdf": "https://zenodo.org/api/records/25817387/files/which-bridges-to-follow.pdf/content",
+    "doi": "10.5281/zenodo.25817387",
+    "version": "1.0",
+    "date": "2026-12-30",
+    "updated": "2026-12-30",
+    "added": "2027-01-01",
+    "authors": [
+      "Alex Lerman"
+    ],
+    "target": "mixed",
+    "categories": [
+      "trustworthiness/reliability",
+      "foundations/inference"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Studies which expanded passages reach a multi-hop retrieval judge. The author reports that a small learned selector and untrained rank fusion recover missing evidence with a local 4B judge; original abstract and repository claims await full-text audit.",
+    "summary": "Studies which expanded passages reach a multi-hop retrieval judge. The author reports that a small learned selector and untrained rank fusion recover missing evidence with a local 4B judge; original abstract and repository claims await full-text audit.",
+    "brief_zh": "研究多跳检索扩展候选中哪些段落能送达评审器。作者报告小型学习选择器和无训练排序融合配合本地4B评审器可找回缺失证据；已核对原始摘要与仓库说明，全文仍待审。",
+    "summary_zh": "研究多跳检索扩展候选中哪些段落能送达评审器。作者报告小型学习选择器和无训练排序融合配合本地4B评审器可找回缺失证据；已核对原始摘要与仓库说明，全文仍待审。",
+    "theme": "Reliability",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [],
+    "code": "https://github.com/AlexLerman/which-bridges",
+    "related_urls": [
+      "https://doi.org/10.5281/zenodo.25817386"
+    ],
+    "evidence": "Zenodo original metadata/abstract and author repository README.",
+    "review": "2027-01-01: Abstract and README reviewed; PDF retrieval failed.",
+    "limitation": "Repository baseline is the author’s own implementation of SAG2, not the original authors’ code. Full-text and raw-artifact audit pending."
+  },
+  {
+    "id": "jev-engineering-kit",
+    "title": "alphaonedev/jev-engineering-kit",
+    "short": "Jev engineering intake and security helpers",
+    "kind": "Project",
+    "url": "https://github.com/alphaonedev/jev-engineering-kit",
+    "date": "2026-12-31",
+    "updated": "2026-12-31",
+    "version": "2026-12-31T17:57:31Z",
+    "added": "2027-01-01",
+    "authors": [
+      "alphaonedev"
+    ],
+    "target": "hosted",
+    "categories": [
+      "applications/agents",
+      "applications/code"
+    ],
+    "contributions": [
+      "tool",
+      "defense"
+    ],
+    "brief_en": "Python helpers combine Jev classification with deterministic checks for untrusted agent inputs, CI logs and dependency advisories. The intake envelope retains untrusted provenance even after a SAFE verdict; security effectiveness and ROI claims are not independently validated.",
+    "summary": "Python helpers combine Jev classification with deterministic checks for untrusted agent inputs, CI logs and dependency advisories. The intake envelope retains untrusted provenance even after a SAFE verdict; security effectiveness and ROI claims are not independently validated.",
+    "brief_zh": "Python工具将Jev分类与确定性检查结合，用于智能体不可信输入、CI日志和依赖通告。输入封装即使得到SAFE判定仍保留不可信来源标记；安全效果与收益主张尚未独立验证。",
+    "summary_zh": "Python工具将Jev分类与确定性检查结合，用于智能体不可信输入、CI日志和依赖通告。输入封装即使得到SAFE判定仍保留不可信来源标记；安全效果与收益主张尚未独立验证。",
+    "theme": "Cybersecurity",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [],
+    "license": "Apache-2.0",
+    "evidence": "GitHub metadata, README, SECURITY.md, license and selected intake-envelope source code.",
+    "review": "2027-01-01: Read-only source review; no candidate code or model calls executed.",
+    "limitation": "Describes implemented mechanisms; not a security certification or independently measured benchmark."
   }
 ]
