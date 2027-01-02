@@ -6,6 +6,27 @@
     <description>Jev research papers, ordered by first public publication date.</description>
     <language>en</language>
     <item>
+      <title>Cyber-Jev: A Calibrated Typed-Decision Cross-Encoder for Application-Layer Security Checks under Out-of-Domain Evaluation</title>
+      <link>https://doi.org/10.62762/ngcst.2026.358984</link>
+      <guid isPermaLink="false">https://doi.org/10.62762/ngcst.2026.358984#publication</guid>
+      <description>Trains a 22.7M cross-encoder for HTTP attacks, prompt injection and phishing URLs. Source-held-out evaluation supports HTTP ranking gains, while prompt-injection performance trails TF-IDF and phishing gains over a length-only baseline remain inconclusive.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access</title>
+      <link>https://arxiv.org/abs/2612.51072</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.51072#publication</guid>
+      <description>Decomposes memory access into Retrieve, Expand and Decide. On identical candidate pools, typed judges trade larger deliveries for higher evidence completeness; controlled bridge removal shows that Jev decisions depend on other passages.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents</title>
+      <link>https://arxiv.org/abs/2612.50648</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.50648#publication</guid>
+      <description>Uses a bounded attention window and recurrent memory to score Wait, Success and Failure in robotic execution. Matched-planner experiments reduce monitoring calls; real-arm success rises from 12/90 to 19/90, with timing measured only on successful episodes.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility</title>
       <link>https://arxiv.org/abs/2612.49577</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.49577#publication</guid>
@@ -388,6 +409,13 @@
       <link>https://arxiv.org/abs/2611.14115</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2611.14115#publication</guid>
       <description>LEASH combines a shared policy with task, action and commit gates. On RoboRisk, Astra’s simulated harm falls from 11.23% to 0%; four physical planners record 0/13 harm with 11/13 safe success. The baseline lacks the policy, gate components are not ablated, and some category-level completion rates worsen.</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Omni-JEV: Text and Dual-Stream Speech Decisions</title>
+      <link>https://arxiv.org/abs/2611.13777</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.13777#publication</guid>
+      <description>Maps text and role-indexed speech to five interaction actions. Matched Gaussian and categorical RLCD continuations have nearly equal accuracy but different macro-F1 and probability errors; categorical continuation lowers Brier error and NLL in both modalities.</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1154,6 +1182,13 @@
       <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>A Survey on Jev: Prior Research, Adaptation Costs, and Evidence of System One Models</title>
+      <link>https://evan-py-chen.github.io/jev-survey/</link>
+      <guid isPermaLink="false">https://evan-py-chen.github.io/jev-survey/#publication</guid>
+      <description>Relates typed decisions to routing, zero-shot classification and label-probability readout. Separates the costs of adding candidate models, specifying decisions and meeting deployment constraints, and synthesizes mixed evidence on cost, accuracy and calibration.</description>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>DecisionRobust: Benchmarking Robustness for JEV Style Decision Models Across Text and Vision</title>
       <link>https://arxiv.org/abs/2610.19118</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2610.19118#publication</guid>
@@ -1369,41 +1404,6 @@
       <guid isPermaLink="false">https://arxiv.org/abs/2610.14404#publication</guid>
       <description>Separates source fidelity, question-to-action meaning and response relevance in a Jev 1.13.0 pipeline. Bounded substitutions produce wrong final decisions from locally correct answers in 6/6 selected state targets, 11/12 question cases and 12/12 stale-response cases; matched checks stop the tested interventions, with clean rejections for source verification.</description>
       <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Does System One Transfer? Calibrated Typed-Decision Models, Label Budgets, and Translation for Indonesian Regional Languages</title>
-      <link>https://arxiv.org/abs/2610.14112</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.14112#publication</guid>
-      <description>Evaluates Jev and Laya-multilingual across Indonesian regional-language sentiment and emotion tasks. Translation improves accuracy while stable ECE masks degraded error ranking; confidence-gated cascades trade local labels and API cost against accuracy.</description>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>When Faster Decisions Do Not Make Better Agents: An Empirical Study of Jev in Agent Workflows</title>
-      <link>https://arxiv.org/abs/2610.13092</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.13092#publication</guid>
-      <description>Across 4,500 agent executions, Jev lowers decision costs and latency, but mobile-agent success losses and recovery overhead can offset savings per delivered outcome.</description>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>One Word Opens the Gate: The Option-Channel Attack on Typed Decision Models as Agent Guardrails</title>
-      <link>https://arxiv.org/abs/2610.12292</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.12292#publication</guid>
-      <description>Separates fail-open and fail-closed errors in open decision-model guardrails; misleading option names can reverse decisions when labels enter the model input.</description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Specialized Decision Models vs. General-Purpose LLMs: Benchmarking Jev Across Knowledge, Reasoning, and Multilingual Tasks</title>
-      <link>https://arxiv.org/abs/2610.11978</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.11978#publication</guid>
-      <description>Compares Jev with 19 LLMs on 13 benchmarks; strong knowledge scores coexist with a marked weakness on mathematical word problems.</description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Can Decision Models Understand Stance? Evaluating Jev Against General-Purpose LLMs</title>
-      <link>https://arxiv.org/abs/2610.11901</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2610.11901#publication</guid>
-      <description>Jev matches GPT-5.6 on English VAST stance labels but trails stronger models on Chinese conversational stance, especially favor-versus-against distinctions.</description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

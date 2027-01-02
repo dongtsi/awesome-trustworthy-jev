@@ -896,5 +896,29 @@
     "type": "paper",
     "checked": "2027-01-01",
     "verification": "Paper-level provenance for InteractionBench, IPIBench and matched-planner polling controls. Matched-load comparison uses 12 streams on eight H200 GPUs."
+  },
+  "Cyber-Jev v5 security evaluation": {
+    "url": "https://github.com/shubham10divakar/CyberJev/blob/main/DATA.md",
+    "type": "repository",
+    "checked": "2027-01-02",
+    "verification": "22 public sources in reported v5; 50,040 train, 3,700 calibration, 9,198 in-domain test, 17,271 held-out and 8,063 OOD validation examples. Source provenance and license notes read; data not downloaded or rebuilt. 25 retained sources includes v6 additions."
+  },
+  "RED memory-access evaluation": {
+    "url": "https://arxiv.org/abs/2612.51072",
+    "type": "paper",
+    "checked": "2027-01-02",
+    "verification": "469 evidence-annotated questions across MemoryAgentBench FactConsolidation, LoCoMo and LongMemEval-S. Extended LoCoMo has 997 questions including the original 197, not an independent additional 997. Paper-level provenance."
+  },
+  "TaskJev execution-monitoring evaluation": {
+    "url": "https://arxiv.org/abs/2612.50648",
+    "type": "paper",
+    "checked": "2027-01-02",
+    "verification": "Episode-separated 65,899/3,442/3,667 training/validation/test queries from AgiBot IL, RoboReward and REASSEMBLE. Closed-loop RoboVoLo 240, LIBERO-10 300, RoboCerebra 300 episodes per configuration; real arm 90 per configuration. Paper-level provenance; release files not verified."
+  },
+  "Omni-JEV bilingual interaction corpus": {
+    "url": "https://arxiv.org/abs/2611.13777",
+    "type": "paper",
+    "checked": "2027-01-02",
+    "verification": "Nine source families, 57,240 linked components; 313,486 training and 34,860 test instances. Component-linked 90/10 split, no validation set. Text/audio labels include task-given scenarios and weak supervision. Paper-level source; dataset release not independently checked."
   }
 }

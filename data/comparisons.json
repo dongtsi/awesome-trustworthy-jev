@@ -2449,5 +2449,89 @@
     },
     "source_section": "Sections 4–6; Appendices A, D.2, E.1 and F.2, selected HTML audit; released artifacts not verified.",
     "source": "https://arxiv.org/html/2612.49003v1"
+  },
+  {
+    "id": "cyber-jev-358984",
+    "category": "trustworthiness/reliability",
+    "datasets": [
+      "Cyber-Jev v5 security evaluation"
+    ],
+    "data_role": {
+      "en": "Separate source-held-out test and OOD selection sets; source and length controls accompany pooled metrics.",
+      "zh": "独立的留出来源测试集与域外模型选择集；同时报告分来源与长度基线。"
+    },
+    "design": {
+      "en": "Three model seeds; v5 uses 22 sources. Held-out texts and URL hosts are excluded from training. Most baselines use one run; TF-IDF HTTP uses earlier v2 training data.",
+      "zh": "模型使用三个种子；v5含22个来源。训练去除留出文本及URL主机；多数基线仅跑一次，HTTP的TF-IDF使用较早v2训练数据。"
+    },
+    "reading": {
+      "en": "Held-out AUROC: HTTP 0.962 versus TF-IDF 0.657; injection 0.812 versus 0.880. Phishing 0.808 has no established gain over length-only 0.800. Calibration degrades out of domain.",
+      "zh": "留出AUROC：HTTP为0.962对TF-IDF的0.657；注入为0.812对0.880。钓鱼0.808相对仅长度0.800未确立优势，域外校准变差。"
+    },
+    "source_section": "Sections 4–5, Tables 2–8. Accuracy uses two-pass inference; 3.9 ms median CPU latency uses one-pass int8, eight threads, batch 1, 300 requests.",
+    "source": "https://www.icck.org/article/abs/ngcst.2026.358984.pdf"
+  },
+  {
+    "id": "2612.51072",
+    "category": "trustworthiness/reliability",
+    "datasets": [
+      "RED memory-access evaluation"
+    ],
+    "data_role": {
+      "en": "469 annotated questions; identical top-100 pools have a 412-question completeness ceiling.",
+      "zh": "469个标注问题；相同前100候选池的完整证据上限为412题。"
+    },
+    "design": {
+      "en": "Threshold sweeps compare full-pool typed decisions with pointwise reranking and LLM selection; bridge removal tests cross-passage dependence.",
+      "zh": "阈值扫描比较全候选池类型化决策、逐项重排与LLM选择；移除桥接证据检验跨段落依赖。"
+    },
+    "reading": {
+      "en": "Jev and Gemini reach 398–399 complete deliveries near 13 passages. Removing a bridge reduces Jev answer-passage selection by 76.9 points. Higher completeness uses more passages and is not identical to answer correctness.",
+      "zh": "Jev与Gemini在约13段时达到398–399题完整交付；去掉桥接证据使Jev选择答案段落的比例下降76.9个百分点。更高完整率使用更多段落，并不等同回答正确。"
+    },
+    "source_section": "Sections 4, 6–8; Figure 4 and selected Tables 18–19, 26, 28. 997-item LoCoMo extension contains the initial 197 items; frozen-threshold results are separate.",
+    "source": "https://arxiv.org/html/2612.51072v1"
+  },
+  {
+    "id": "2612.50648",
+    "category": "trustworthiness/reliability",
+    "datasets": [
+      "TaskJev execution-monitoring evaluation"
+    ],
+    "data_role": {
+      "en": "Three simulation benchmarks and three real-arm tasks, 30 episodes each per real-arm configuration.",
+      "zh": "三个仿真基准及三个实机任务；实机每种配置每任务30回合。"
+    },
+    "design": {
+      "en": "Same Qwen-3.8-Max planner and pi0.5 policy. TaskJev monitors at 1 Hz with a 0.8 threshold for two consecutive checks; compare periodic monitoring and cache ablation.",
+      "zh": "相同Qwen-3.8-Max规划器与pi0.5策略；TaskJev每秒检查，连续两次达到0.8触发转换，对照周期监控与缓存消融。"
+    },
+    "reading": {
+      "en": "Pooled real-arm success 19/90 versus 12/90, a 7.78-point absolute increase. Completion times 142.26 versus 227.92 seconds use only successful episodes and thus different episode subsets.",
+      "zh": "实机合并成功19/90对12/90，绝对增加7.78个百分点。142.26对227.92秒的耗时只统计成功回合，两组对应不同样本子集。"
+    },
+    "source_section": "Original HTML IV-A–IV-C, Tables I–III; limits and selected architecture description. Reported relative improvement is 58.3%, not 58.3 percentage points.",
+    "source": "https://arxiv.org/html/2612.50648v1"
+  },
+  {
+    "id": "2611.13777",
+    "category": "trustworthiness/reliability",
+    "datasets": [
+      "Omni-JEV bilingual interaction corpus"
+    ],
+    "data_role": {
+      "en": "24,287 audio and 10,573 text tests from component-linked split; no validation split.",
+      "zh": "按关联组件划分后含24,287个语音及10,573个文本测试样本；没有验证集。"
+    },
+    "design": {
+      "en": "Same SFT parent, example order, candidate permutations and 78,372 optimizer updates; one seed per complete Gaussian/categorical strategy.",
+      "zh": "共享SFT起点、样本顺序、候选置换和78,372次优化更新；高斯及分类完整策略各使用一个种子。"
+    },
+    "reading": {
+      "en": "Gaussian audio macro-F1 leads by 0.77 points; categorical text macro-F1 leads by 0.85. Categorical Brier error is 10.96% lower on audio and 5.93% lower on text; this does not isolate the estimator.",
+      "zh": "高斯语音宏F1高0.77个百分点，分类文本宏F1高0.85；分类的语音及文本Brier误差分别低10.96%和5.93%，不能单独归因于估计器。"
+    },
+    "source_section": "v2 Sections 6–8 and Tables 3–6; rewards, exploration spaces and sample counts differ. External-model comparison also differs in adaptation and audio inputs.",
+    "source": "https://arxiv.org/html/2611.13777v2"
   }
 ]

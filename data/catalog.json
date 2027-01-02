@@ -23759,5 +23759,211 @@
     "evidence": "GitHub metadata, README, SECURITY.md, license and selected intake-envelope source code.",
     "review": "2027-01-01: Read-only source review; no candidate code or model calls executed.",
     "limitation": "Describes implemented mechanisms; not a security certification or independently measured benchmark."
+  },
+  {
+    "title": "A Survey on Jev: Prior Research, Adaptation Costs, and Evidence of System One Models",
+    "date": "2026-10-13",
+    "updated": "2026-11-21",
+    "version": "author-PDF-7541a91",
+    "authors": [
+      "Evan Chen",
+      "Jiamu Zhang",
+      "Tianze Yang",
+      "Kelly Wan",
+      "Liangjie Hong",
+      "Liang Wu"
+    ],
+    "url": "https://evan-py-chen.github.io/jev-survey/",
+    "pdf": "https://evan-py-chen.github.io/jev-survey/jev-survey.pdf",
+    "doi": "10.1145/3875656.3875665",
+    "code": "https://github.com/evan-py-chen/jev-survey",
+    "related_urls": [
+      "https://doi.org/10.1145/3875656.3875665"
+    ],
+    "id": "chen-jev-survey",
+    "short": "Prior work and adaptation costs of typed decisions",
+    "kind": "Paper",
+    "added": "2027-01-02",
+    "target": "mixed",
+    "categories": [
+      "foundations/interfaces",
+      "trustworthiness/reliability"
+    ],
+    "contributions": [
+      "survey",
+      "analysis"
+    ],
+    "brief_en": "Relates typed decisions to routing, zero-shot classification and label-probability readout. Separates the costs of adding candidate models, specifying decisions and meeting deployment constraints, and synthesizes mixed evidence on cost, accuracy and calibration.",
+    "summary": "Relates typed decisions to routing, zero-shot classification and label-probability readout. Separates the costs of adding candidate models, specifying decisions and meeting deployment constraints, and synthesizes mixed evidence on cost, accuracy and calibration.",
+    "brief_zh": "梳理类型化决策与路由、零样本分类、标签概率读出的关系。区分增加候选模型、定义新决策和满足部署约束的适配成本，并综合成本、准确率及校准的不同证据。",
+    "summary_zh": "梳理类型化决策与路由、零样本分类、标签概率读出的关系。区分增加候选模型、定义新决策和满足部署约束的适配成本，并综合成本、准确率及校准的不同证据。",
+    "theme": "Foundations",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [],
+    "evidence": "Author PDF abstract and selected Sections 2–5; author repository history establishes first public version on 2026-10-13. Publisher metadata alone dates the proceedings version to December 31.",
+    "review": "Reviewed 2027-01-02; selected original methods, evaluation and limitations. No independent execution.",
+    "limitation": "Survey synthesizes existing studies, not a new controlled benchmark. Authors also develop AnyJev; publisher full text was inaccessible. Author PDF last changed on 2026-11-21."
+  },
+  {
+    "title": "Cyber-Jev: A Calibrated Typed-Decision Cross-Encoder for Application-Layer Security Checks under Out-of-Domain Evaluation",
+    "date": "2026-12-31",
+    "updated": "2026-12-31",
+    "version": "published-2026-12-31",
+    "authors": [
+      "Subham Divakar",
+      "Rojalina Priyadarshini"
+    ],
+    "url": "https://doi.org/10.62762/ngcst.2026.358984",
+    "pdf": "https://www.icck.org/article/abs/ngcst.2026.358984.pdf",
+    "doi": "10.62762/ngcst.2026.358984",
+    "code": "https://github.com/shubham10divakar/CyberJev",
+    "id": "cyber-jev-358984",
+    "short": "Typed security checks under source shift",
+    "kind": "Paper",
+    "added": "2027-01-02",
+    "target": "research",
+    "categories": [
+      "applications/intrusion",
+      "applications/agents",
+      "applications/phishing",
+      "trustworthiness/reliability"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Trains a 22.7M cross-encoder for HTTP attacks, prompt injection and phishing URLs. Source-held-out evaluation supports HTTP ranking gains, while prompt-injection performance trails TF-IDF and phishing gains over a length-only baseline remain inconclusive.",
+    "summary": "Trains a 22.7M cross-encoder for HTTP attacks, prompt injection and phishing URLs. Source-held-out evaluation supports HTTP ranking gains, while prompt-injection performance trails TF-IDF and phishing gains over a length-only baseline remain inconclusive.",
+    "brief_zh": "训练22.7M交叉编码器判断HTTP攻击、提示注入及钓鱼URL。留出来源评测支持HTTP排序改善，但提示注入落后于TF-IDF，钓鱼检测相对仅长度基线的优势尚不明确。",
+    "summary_zh": "训练22.7M交叉编码器判断HTTP攻击、提示注入及钓鱼URL。留出来源评测支持HTTP排序改善，但提示注入落后于TF-IDF，钓鱼检测相对仅长度基线的优势尚不明确。",
+    "theme": "Reliability",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [
+      "Cyber-Jev v5 security evaluation"
+    ],
+    "evidence": "Publisher PDF Sections 4–5, Tables 2–8, original README and DATA.md. Published date verified on original PDF.",
+    "review": "Reviewed 2027-01-02; selected original methods, evaluation and limitations. No independent execution.",
+    "limitation": "Reported v5 uses 22 sources; 25 is the total after v6 additions. Three seeds for Cyber-Jev, one run for most baselines. CPU latency is one-pass int8; AUROC table uses two-pass inference. Actual hosted weight files not verified."
+  },
+  {
+    "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+    "date": "2026-12-31",
+    "updated": "2026-12-31",
+    "version": "2612.51072v1",
+    "authors": [
+      "Achira Lin",
+      "Chao Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2612.51072",
+    "pdf": "https://arxiv.org/pdf/2612.51072v1",
+    "doi": "10.48550/arXiv.2612.51072",
+    "id": "2612.51072",
+    "short": "Evidence completeness in modular memory access",
+    "kind": "Paper",
+    "added": "2027-01-02",
+    "target": "mixed",
+    "categories": [
+      "trustworthiness/reliability",
+      "foundations/inference"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Decomposes memory access into Retrieve, Expand and Decide. On identical candidate pools, typed judges trade larger deliveries for higher evidence completeness; controlled bridge removal shows that Jev decisions depend on other passages.",
+    "summary": "Decomposes memory access into Retrieve, Expand and Decide. On identical candidate pools, typed judges trade larger deliveries for higher evidence completeness; controlled bridge removal shows that Jev decisions depend on other passages.",
+    "brief_zh": "将记忆访问拆为检索、扩展与决策。在相同候选池上，类型化评审器以更多输出段落换取更高证据完整率；移除桥接证据的受控实验显示Jev判断依赖其他段落。",
+    "summary_zh": "将记忆访问拆为检索、扩展与决策。在相同候选池上，类型化评审器以更多输出段落换取更高证据完整率；移除桥接证据的受控实验显示Jev判断依赖其他段落。",
+    "theme": "Reliability",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [
+      "RED memory-access evaluation"
+    ],
+    "evidence": "Original HTML Sections 4–8 and selected comparison tables; arXiv metadata verified.",
+    "review": "Reviewed 2027-01-02; selected original methods, evaluation and limitations. No independent execution.",
+    "limitation": "Annotated-source completeness is a proxy for sufficiency. Threshold sweeps on the 469-item diagnostic suite are distinct from frozen-threshold extended LoCoMo evaluation. Dataset and model choices constrain cost and accuracy comparisons."
+  },
+  {
+    "title": "TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents",
+    "date": "2026-12-31",
+    "updated": "2026-12-31",
+    "version": "2612.50648v1",
+    "authors": [
+      "Jingqiu Wu",
+      "Lei Yao",
+      "Yirui Zhou",
+      "Lap-Pui Chau",
+      "Yi Wang"
+    ],
+    "url": "https://arxiv.org/abs/2612.50648",
+    "pdf": "https://arxiv.org/pdf/2612.50648v1",
+    "doi": "10.48550/arXiv.2612.50648",
+    "id": "2612.50648",
+    "short": "Streaming execution-state verification",
+    "kind": "Paper",
+    "added": "2027-01-02",
+    "target": "research",
+    "categories": [
+      "foundations/architecture",
+      "trustworthiness/reliability"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Uses a bounded attention window and recurrent memory to score Wait, Success and Failure in robotic execution. Matched-planner experiments reduce monitoring calls; real-arm success rises from 12/90 to 19/90, with timing measured only on successful episodes.",
+    "summary": "Uses a bounded attention window and recurrent memory to score Wait, Success and Failure in robotic execution. Matched-planner experiments reduce monitoring calls; real-arm success rises from 12/90 to 19/90, with timing measured only on successful episodes.",
+    "brief_zh": "用有界注意力窗口和循环记忆判断机器人执行中的等待、成功与失败。相同规划器下减少监控调用；实机成功次数从12/90增至19/90，耗时只按成功回合统计。",
+    "summary_zh": "用有界注意力窗口和循环记忆判断机器人执行中的等待、成功与失败。相同规划器下减少监控调用；实机成功次数从12/90增至19/90，耗时只按成功回合统计。",
+    "theme": "Foundations",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [
+      "TaskJev execution-monitoring evaluation"
+    ],
+    "evidence": "Original HTML Sections III–IV, Tables I–III and limitations; arXiv metadata verified.",
+    "review": "Reviewed 2027-01-02; selected original methods, evaluation and limitations. No independent execution.",
+    "limitation": "Task-trained Qwen3.5-4B with an MSO head, not the TypeSafe hosted model. Robot results cover three tasks, 30 episodes each per configuration. No independently verified model release or deployment safety guarantee."
+  },
+  {
+    "title": "Omni-JEV: Text and Dual-Stream Speech Decisions",
+    "date": "2026-11-10",
+    "updated": "2026-11-11",
+    "version": "2611.13777v2",
+    "authors": [
+      "Shengzhou Kong"
+    ],
+    "url": "https://arxiv.org/abs/2611.13777",
+    "pdf": "https://arxiv.org/pdf/2611.13777v2",
+    "doi": "10.48550/arXiv.2611.13777",
+    "id": "2611.13777",
+    "short": "Speech action probabilities and RLCD trade-offs",
+    "kind": "Paper",
+    "added": "2027-01-02",
+    "target": "research",
+    "categories": [
+      "foundations/architecture",
+      "trustworthiness/reliability"
+    ],
+    "contributions": [
+      "research",
+      "evaluation"
+    ],
+    "brief_en": "Maps text and role-indexed speech to five interaction actions. Matched Gaussian and categorical RLCD continuations have nearly equal accuracy but different macro-F1 and probability errors; categorical continuation lowers Brier error and NLL in both modalities.",
+    "summary": "Maps text and role-indexed speech to five interaction actions. Matched Gaussian and categorical RLCD continuations have nearly equal accuracy but different macro-F1 and probability errors; categorical continuation lowers Brier error and NLL in both modalities.",
+    "brief_zh": "将文本和按角色区分的语音映射为五种交互动作。匹配条件下的高斯与分类RLCD准确率接近，但宏F1及概率误差不同；分类策略在两种模态上均降低Brier误差和NLL。",
+    "summary_zh": "将文本和按角色区分的语音映射为五种交互动作。匹配条件下的高斯与分类RLCD准确率接近，但宏F1及概率误差不同；分类策略在两种模态上均降低Brier误差和NLL。",
+    "theme": "Foundations",
+    "scope": "Jev",
+    "schema_version": 2,
+    "datasets": [
+      "Omni-JEV bilingual interaction corpus"
+    ],
+    "evidence": "Original v2 HTML Sections 6–8, Tables 3–6, and original version metadata.",
+    "review": "Reviewed 2027-01-02; selected original methods, evaluation and limitations. No independent execution.",
+    "limitation": "Single training seed and no validation split. Complete strategies differ in reward and exploration as well as estimator. External baselines have different adaptation and audio inputs; source composition confounds language comparisons."
   }
 ]

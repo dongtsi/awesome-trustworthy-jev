@@ -4,6 +4,9 @@ Grouped by first public publication date.
 
 ## 2026-12-31
 
+- [Cyber-Jev: A Calibrated Typed-Decision Cross-Encoder for Application-Layer Security Checks under Out-of-Domain Evaluation](https://doi.org/10.62762/ngcst.2026.358984) — Trains a 22.7M cross-encoder for HTTP attacks, prompt injection and phishing URLs. Source-held-out evaluation supports HTTP ranking gains, while prompt-injection performance trails TF-IDF and phishing gains over a length-only baseline remain inconclusive. `Evaluation` · [PDF](https://www.icck.org/article/abs/ngcst.2026.358984.pdf) · [Code](https://github.com/shubham10divakar/CyberJev)
+- [Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access](https://arxiv.org/abs/2612.51072) — Decomposes memory access into Retrieve, Expand and Decide. On identical candidate pools, typed judges trade larger deliveries for higher evidence completeness; controlled bridge removal shows that Jev decisions depend on other passages. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.51072v1)
+- [TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents](https://arxiv.org/abs/2612.50648) — Uses a bounded attention window and recurrent memory to score Wait, Success and Failure in robotic execution. Matched-planner experiments reduce monitoring calls; real-arm success rises from 12/90 to 19/90, with timing measured only on successful episodes. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.50648v1)
 - [Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility](https://arxiv.org/abs/2612.49577) — Evaluates risk monitoring and policy-compliant response steering, including Jev as a classifier baseline. The abstract reports improved safety compliance while retaining scientific utility; detailed benchmark and artifact review remains pending. `Evaluation` · [PDF](https://arxiv.org/pdf/2612.49577v1)
 
 ## 2026-12-30
@@ -128,6 +131,7 @@ Grouped by first public publication date.
 ## 2026-11-10
 
 - [LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115) — LEASH combines a shared policy with task, action and commit gates. On RoboRisk, Astra’s simulated harm falls from 11.23% to 0%; four physical planners record 0/13 harm with 11/13 safe success. The baseline lacks the policy, gate components are not ablated, and some category-level completion rates worsen. `Evaluation` · [PDF](https://arxiv.org/pdf/2611.14115v1) · [Code](https://github.com/zhuqinfeng1999/LEASH)
+- [Omni-JEV: Text and Dual-Stream Speech Decisions](https://arxiv.org/abs/2611.13777) — Maps text and role-indexed speech to five interaction actions. Matched Gaussian and categorical RLCD continuations have nearly equal accuracy but different macro-F1 and probability errors; categorical continuation lowers Brier error and NLL in both modalities. `Evaluation` · [PDF](https://arxiv.org/pdf/2611.13777v2)
 
 ## 2026-11-09
 
@@ -321,6 +325,7 @@ Grouped by first public publication date.
 
 ## 2026-10-13
 
+- [A Survey on Jev: Prior Research, Adaptation Costs, and Evidence of System One Models](https://evan-py-chen.github.io/jev-survey/) — Relates typed decisions to routing, zero-shot classification and label-probability readout. Separates the costs of adding candidate models, specifying decisions and meeting deployment constraints, and synthesizes mixed evidence on cost, accuracy and calibration. `Survey · Analysis` · [PDF](https://evan-py-chen.github.io/jev-survey/jev-survey.pdf) · [Code](https://github.com/evan-py-chen/jev-survey)
 - [DecisionRobust: Benchmarking Robustness for JEV Style Decision Models Across Text and Vision](https://arxiv.org/abs/2610.19118) — Benchmarks text and visual attacks with held-out target models; robustness varies by task and attack, and label-consistency checks reduce apparent attack success. `Evaluation` · [PDF](https://arxiv.org/pdf/2610.19118v1)
 - [BLADE: Auditing Information Use for Failure Attribution in LLM Multi-Agent Systems](https://arxiv.org/abs/2610.18780) — Audits source-to-decision handoffs with Jev to distinguish error introduction, propagation and repair; improves failure-step localization on five multi-agent benchmark subsets. `Evaluation` · [PDF](https://arxiv.org/pdf/2610.18780v1)
 - [Jeva: System One Models from First Principles](https://arxiv.org/abs/2610.18773) — Introduces a decision architecture with independent option encoding, symmetric aggregation and separate coverage estimation to support permutation invariance, null outcomes and cached reuse. `Evaluation` · [PDF](https://arxiv.org/pdf/2610.18773v1)

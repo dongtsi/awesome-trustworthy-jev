@@ -4,6 +4,9 @@
 
 ## 2026-12-31
 
+- [Cyber-Jev: A Calibrated Typed-Decision Cross-Encoder for Application-Layer Security Checks under Out-of-Domain Evaluation](https://doi.org/10.62762/ngcst.2026.358984) — 训练22.7M交叉编码器判断HTTP攻击、提示注入及钓鱼URL。留出来源评测支持HTTP排序改善，但提示注入落后于TF-IDF，钓鱼检测相对仅长度基线的优势尚不明确。 `评测` · [PDF](https://www.icck.org/article/abs/ngcst.2026.358984.pdf) · [代码](https://github.com/shubham10divakar/CyberJev)
+- [Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access](https://arxiv.org/abs/2612.51072) — 将记忆访问拆为检索、扩展与决策。在相同候选池上，类型化评审器以更多输出段落换取更高证据完整率；移除桥接证据的受控实验显示Jev判断依赖其他段落。 `评测` · [PDF](https://arxiv.org/pdf/2612.51072v1)
+- [TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents](https://arxiv.org/abs/2612.50648) — 用有界注意力窗口和循环记忆判断机器人执行中的等待、成功与失败。相同规划器下减少监控调用；实机成功次数从12/90增至19/90，耗时只按成功回合统计。 `评测` · [PDF](https://arxiv.org/pdf/2612.50648v1)
 - [Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility](https://arxiv.org/abs/2612.49577) — 评测风险监测与符合策略的响应控制，并将Jev作为分类基线。摘要报告安全遵从与科学任务效用的改善；具体基准与实验材料仍待详审。 `评测` · [PDF](https://arxiv.org/pdf/2612.49577v1)
 
 ## 2026-12-30
@@ -128,6 +131,7 @@
 ## 2026-11-10
 
 - [LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115) — LEASH组合共享策略与任务、动作和提交门控。在RoboRisk上，Astra仿真伤害率由11.23%降至0%；四个实体规划模型均为0/13伤害、11/13安全成功。基线未使用该策略、缺少门控组件消融，部分类别的完成率仍下降。 `评测` · [PDF](https://arxiv.org/pdf/2611.14115v1) · [代码](https://github.com/zhuqinfeng1999/LEASH)
+- [Omni-JEV: Text and Dual-Stream Speech Decisions](https://arxiv.org/abs/2611.13777) — 将文本和按角色区分的语音映射为五种交互动作。匹配条件下的高斯与分类RLCD准确率接近，但宏F1及概率误差不同；分类策略在两种模态上均降低Brier误差和NLL。 `评测` · [PDF](https://arxiv.org/pdf/2611.13777v2)
 
 ## 2026-11-09
 
@@ -321,6 +325,7 @@
 
 ## 2026-10-13
 
+- [A Survey on Jev: Prior Research, Adaptation Costs, and Evidence of System One Models](https://evan-py-chen.github.io/jev-survey/) — 梳理类型化决策与路由、零样本分类、标签概率读出的关系。区分增加候选模型、定义新决策和满足部署约束的适配成本，并综合成本、准确率及校准的不同证据。 `综述 · 分析` · [PDF](https://evan-py-chen.github.io/jev-survey/jev-survey.pdf) · [代码](https://github.com/evan-py-chen/jev-survey)
 - [DecisionRobust: Benchmarking Robustness for JEV Style Decision Models Across Text and Vision](https://arxiv.org/abs/2610.19118) — 以留出目标模型评测文本与视觉攻击；鲁棒性随任务和攻击类型变化，标签一致性复核会降低表观攻击成功率。 `评测` · [PDF](https://arxiv.org/pdf/2610.19118v1)
 - [BLADE: Auditing Information Use for Failure Attribution in LLM Multi-Agent Systems](https://arxiv.org/abs/2610.18780) — 用 Jev 审计信息来源到决策的交接，区分错误引入、传播和修复；在五组多智能体基准子集上改善故障步骤定位。 `评测` · [PDF](https://arxiv.org/pdf/2610.18780v1)
 - [Jeva: System One Models from First Principles](https://arxiv.org/abs/2610.18773) — 通过独立选项编码、对称聚合和单独覆盖估计，构建支持排列不变性、空答案与缓存复用的决策架构。 `评测` · [PDF](https://arxiv.org/pdf/2610.18773v1)
